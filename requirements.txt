@@ -1,0 +1,5 @@
+# Use the pre-existing TI Tensorlab r1.4 Python 3.10 environment.
+# This file describes the service dependencies; it does not install TI licensed components.
+numpy==2.2.6
+onnxruntime==1.23.2
+# TI encrypted model loading also uses installed tinyml_tinyverse 1.4.0 and its dependencies.

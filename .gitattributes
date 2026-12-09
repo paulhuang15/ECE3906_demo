@@ -1,0 +1,17 @@
+# Normalize source text while keeping Windows launchers convenient to run.
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.js text eol=lf
+*.css text eol=lf
+*.html text eol=lf
+*.ps1 text eol=crlf
+*.cmd text eol=crlf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+
+# These files contain or are covered by byte-level integrity hashes.
+# Preserve their original bytes, including mixed line endings in TI output.
+data/** -text
+artifacts/** -text
+logs/** -text

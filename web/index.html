@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Motor Load Lab · TI 模型实验台</title>
+  <meta name="description" content="TI CLS_1k_NPU 电机负载分类、量化模型回放与独立评价。">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="masthead"><div class="brand"><img src="/favicon.svg" width="36" height="36" alt=""><div>Motor Load Lab<span>TI 模型 · 电机负载实验台</span></div></div><div class="header-note"><span class="live-dot"></span> 本机参考推理<span id="header-model">正在验证模型版本</span></div></header>
+  <div id="loading" class="loading" role="status">正在核对模型、数据与运行后端…</div>
+  <div id="app" hidden>
+    <nav class="tabs" aria-label="主要视图"><button class="tab active" id="replay-tab" aria-current="page">实验回放</button><button class="tab" id="report-tab">独立测试</button><button class="tab" id="deployment-tab">TI 流程与部署</button><span id="dataset-caption">单电流输入 · 因果窗口</span></nav>
+    <div id="global-error" class="global-error" role="alert" hidden></div>
+    <main id="replay-view" class="workspace">
+      <aside class="experiments">
+        <div class="aside-heading"><span class="eyebrow">EXPERIMENT REPLAY</span><h1>选择回放记录</h1><p>保留测试与跨电机测试。也可导入自己的连续信号。</p><button id="open-import" class="quiet-button import-open" aria-expanded="false" aria-controls="import-panel">＋ 导入自己的数据</button></div>
+        <label for="split-filter">记录范围</label><select id="split-filter"><option value="all">全部测试记录</option><option value="test">Motor A · 保留测试</option><option value="transfer_test">Motor B · 跨电机测试</option><option value="imported">自己导入的记录</option></select>
+        <label for="class-filter">实验真实标签</label><select id="class-filter"><option value="all">全部类别</option><option value="no_load">空载 · no_load</option><option value="loaded">带载 · loaded</option></select>
+        <div class="list-count" id="list-count"></div><div id="trial-list" class="trial-list" aria-label="实验列表"></div>
+        <div class="aside-foot">PMDC Worm Geared Motor · V2<br>作者：dos Reis / Couto / Morandin Junior<br>公开负载数据 · CC BY 4.0</div>
+      </aside>
+      <section class="replay-main" aria-label="波形与预测">
+        <section id="import-panel" class="import-panel" aria-labelledby="import-heading" hidden>
+          <div class="import-heading"><div><div class="eyebrow">YOUR SIGNALS</div><h2 id="import-heading">用当前模型查看新数据</h2><p>时间、电流为必填；电压为可选显示。数据仅在本地处理，不训练模型，也不计入独立测试。</p></div><button id="close-import" class="quiet-button">收起</button></div>
+          <div class="import-file-row"><div><label for="import-file">1 · 选择 CSV、TSV 或 XLSX 文件</label><input id="import-file" type="file" accept=".csv,.tsv,.xlsx"><small id="import-file-info">首行为列标题；每个文件或工作表为一条连续记录，最大 10 MiB。</small></div><div class="import-file-tools"><a class="quiet-button" href="/api/import/example.csv" download="motor-current-example.csv">下载真实电流示例</a><button id="reset-import" class="quiet-button">清空</button></div></div>
+          <div id="import-configuration" hidden>
+            <div id="import-sheet-row" class="import-sheet-row" hidden><label for="import-sheet">工作表</label><select id="import-sheet"></select></div>
+            <h3 class="import-step">2 · 确认列及原始单位</h3>
+            <div class="import-mapping">
+              <div><label for="import-time-column">时间列 · 必填</label><select id="import-time-column"></select><label for="import-time-unit">时间单位</label><select id="import-time-unit"><option value="s">秒 · s</option><option value="ms">毫秒 · ms</option><option value="us">微秒 · µs</option></select></div>
+              <div><label for="import-current-column">电流列 · 必填</label><select id="import-current-column"></select><label for="import-current-unit">电流单位</label><select id="import-current-unit"><option value="A">安培 · A</option><option value="mA">毫安 · mA</option></select></div>
+              <div><label for="import-voltage-column">电压列 · 可选，仅显示</label><select id="import-voltage-column"></select><label for="import-voltage-unit">电压单位</label><select id="import-voltage-unit"><option value="V">伏特 · V</option><option value="mV">毫伏 · mV</option></select></div>
+            </div>
+            <div class="import-preview-heading"><h3>文件内容预览</h3><span id="import-preview-count"></span></div><div class="table-wrap import-preview"><table><thead id="import-preview-head"></thead><tbody id="import-preview-body"></tbody></table></div>
+            <p class="import-contract" id="import-contract"></p><div class="import-actions"><button id="run-import" class="primary-button">校验并生成回放</button><span id="import-backend-caption"></span></div>
+          </div>
+          <p id="import-status" class="import-status" role="status" aria-live="polite">导入的记录只保留在当前页面中，刷新后清除。</p>
+        </section>
+        <div class="section-top"><div><div class="eyebrow" id="trial-split">保留测试</div><h2 id="trial-title">—</h2><div id="trial-details" class="muted">—</div></div><button id="restart" class="quiet-button">重新开始</button></div>
+        <section class="inference-control"><div><label for="inference-backend">当前模型后端</label><select id="inference-backend"></select></div><p id="backend-note">正在核对可用后端…</p></section>
+        <div class="readouts"><article><span class="readout-label">实验真实标签</span><strong id="truth">—</strong><small id="truth-detail">—</small></article><article><span class="readout-label">TI 网络判断</span><strong id="prediction">收集数据中</strong><small id="prediction-detail">等待完整历史窗口</small></article><article><span class="readout-label">带载模型分数</span><strong id="score">—</strong><small>两类输出的 softmax 分数，未经概率校准</small></article></div>
+        <section class="scope"><div class="scope-heading"><div><span class="scope-title">信号回放</span><span id="window-caption"></span></div><span class="scope-time" id="time-label">0.00 s</span></div><canvas id="waveform" height="310" role="img" aria-label="电流随时间变化，电压可选显示；阴影为当前因果观察窗口"></canvas><div class="scope-legend"><span><i class="current-line"></i>电流 / A</span><span id="voltage-legend"><i class="voltage-line"></i>电压 / V（仅显示）</span><span><i class="window-box"></i>当前历史窗口</span></div></section>
+        <div class="transport"><button id="play" class="primary-button">播放实验</button><label class="sr-only" for="seek">回放位置</label><input id="seek" type="range" min="0" max="139" value="0" step="1"><span id="duration">0.00 / 1.39 s</span><label class="sr-only" for="speed">播放速度</label><select id="speed"><option value="0.25">0.25×</option><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option></select></div>
+        <section class="comparison"><div class="comparison-title"><h3>同一窗口，神经网络与传统规则</h3><span id="inference-status" role="status" aria-live="polite">窗口完整后运行预测</span></div><div class="comparison-grid"><div><span>TI 网络 · 两类模型分数</span><strong id="nn-inline">—</strong><div class="score-track"><div id="nn-bar"></div></div><div id="class-scores" class="class-scores">空载 — · 带载 —</div></div><div><span>平均电流阈值规则</span><strong id="baseline-inline">—</strong><div class="baseline-rule" id="baseline-detail">阈值只由验证集选择</div></div></div><p id="inference-provenance">仅当前及过去的电流进入模型；电压和真实标签不作为输入。</p><p id="timing-note">PC 推理、请求往返与板端耗时分别记录。</p></section>
+        <p class="scope-note">当前任务为空载 / 带载识别。带载不等于夹物；公开数据回放未执行车窗保护动作。128 点历史窗口不是实测防夹响应时延。</p>
+      </section>
+    </main>
+    <main id="report-view" class="report-view" hidden>
+      <div class="section-top"><div><div class="eyebrow">INDEPENDENT EVALUATION</div><h1>模型在未见实验上的表现</h1><p class="muted">按完整实验隔离划分；Motor B 仅用于最终跨电机测试。</p></div><a class="quiet-button" href="/api/report" download="ti-motor-report.json">下载完整报告</a></div>
+      <div id="report-summary" class="report-summary"></div><div id="report-results"></div>
+      <section class="report-method"><h2>量化模型误判窗口</h2><div id="report-errors"></div></section>
+      <section class="report-method"><h2>评价契约与局限</h2><div id="report-method"></div></section>
+      <section class="report-method"><h2>数据来源</h2><p>Permanent Magnet Direct Current Worm Geared Motor Data: Voltage, Current, and Speed。Wallace dos Reis、Giselle Couto、Orides Morandin Junior，V2，CC BY 4.0。</p><p><a href="https://data.mendeley.com/datasets/2rkpsss6fd/2" target="_blank" rel="noreferrer">作者数据页与引用信息 ↗</a></p><p>公开数据发布前滤波的因果性未经核实。本项目的窗口只使用当前和过去样本。没有真实夹物标签，不能据此报告防夹准确率。</p></section>
+    </main>
+    <main id="deployment-view" class="report-view" hidden>
+      <div class="section-top"><div><div class="eyebrow">TRACEABLE TI PIPELINE</div><h1>TI 流程与部署</h1><p class="muted">每个阶段使用实际日志、模型版本与产物哈希核对。</p></div><button id="refresh-deployment" class="quiet-button">刷新状态</button></div>
+      <section class="deployment-intro"><div><span class="eyebrow">模型契约</span><h2 id="deployment-model">CLS_1k_NPU</h2><p id="deployment-contract"></p></div><span class="delivery-badge" id="deployment-overall">读取中</span></section>
+      <div id="deployment-cards" class="deployment-cards"></div>
+      <section class="report-method"><h2>实际执行后端</h2><div class="table-wrap"><table><thead><tr><th>后端</th><th>执行位置</th><th>状态与依据</th></tr></thead><tbody id="deployment-backends"></tbody></table></div></section>
+      <section class="report-method"><h2>版本与输入契约</h2><dl id="manifest-details" class="contract-list"></dl><details><summary>查看原始流程状态</summary><pre id="deployment-json"></pre></details></section>
+      <section class="deployment-boundary"><h2>板端与真实防夹验证</h2><p id="board-boundary">未收到目标板真实输出前，板端后端不可用；PC 参考运行不能替代 F28P55 NPU 实测。</p><p>后续使用同版固定向量核对板端输出，再测量资源、采样和保护链路。真实夹物数据须使用独立任务、真值标签与测试报告。</p></section>
+    </main>
+  </div>
+  <footer><span>Motor Load Lab · TI</span><span>真实数据 → 量化模型 → 可追溯验证</span></footer>
+  <script src="/app.js"></script>
+</body>
+</html>

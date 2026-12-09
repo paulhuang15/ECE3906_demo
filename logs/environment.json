@@ -1,0 +1,51 @@
+{
+  "python": "3.10.21 | packaged by conda-forge | (main, Aug 21 2026, 22:38:44) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "C:\\ece3906\\.conda-ti310\\python.exe",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "packages": {
+    "tinyml_modelmaker": {
+      "version": "1.4.0",
+      "location": "C:\\ece3906\\.conda-ti310\\lib\\site-packages"
+    },
+    "tinyml_modelzoo": {
+      "version": "1.4.0",
+      "location": "C:\\ece3906\\.conda-ti310\\lib\\site-packages"
+    },
+    "tinyml_tinyverse": {
+      "version": "1.4.0",
+      "location": "C:\\ece3906\\.conda-ti310\\lib\\site-packages"
+    },
+    "tinyml_torchmodelopt": {
+      "version": "1.4.0",
+      "location": "C:\\ece3906\\.conda-ti310\\lib\\site-packages"
+    },
+    "torch": {
+      "version": "2.7.1",
+      "location": "C:\\ece3906\\.conda-ti310\\lib\\site-packages"
+    },
+    "onnx": {
+      "version": "1.19.1",
+      "location": "C:\\ece3906\\.conda-ti310\\lib\\site-packages"
+    },
+    "onnxruntime": {
+      "version": "1.23.2",
+      "location": "C:\\ece3906\\.conda-ti310\\lib\\site-packages"
+    },
+    "tvm": {
+      "version": null
+    },
+    "ti-mcu-nnc": {
+      "version": "2.1.2",
+      "location": "C:\\ece3906\\.conda-ti310\\lib\\site-packages"
+    }
+  },
+  "source_dataset_sha256": "85203c4b3ad6fbdd05221e1be7fd41ce733376c0f316d7fd5542b604a6854605",
+  "cl2000": "C:\\ece3906\\3906test by TI\\.tools\\ti-cgt-c2000_25.11.1.LTS\\bin\\cl2000.exe",
+  "compiler_version": "25.11.1",
+  "compiler_candidates_checked": [
+    "C:\\Users\\24703\\bin\\ti-cgt-c2000_25.11.1.LTS\\bin\\cl2000.exe",
+    "C:\\ece3906\\3906test by TI\\.tools\\ti-cgt-c2000_25.11.1.LTS\\bin\\cl2000.exe",
+    "C:\\ti\\ccs\\tools\\compiler\\ti-cgt-c2000_25.11.1.LTS\\bin\\cl2000.exe"
+  ],
+  "board_execution": "not_verified"
+}

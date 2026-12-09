@@ -1,0 +1,5 @@
+{
+  "policy": "Only training samples may update QAT observers",
+  "validation_passes": 20,
+  "unchanged_observer_buffers": true
+}

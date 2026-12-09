@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "checked_at": "2026-10-06T04:12:36.962379+00:00",
+  "model_id": "motor_load_cls1k_int8_trainonly_v1",
+  "url": "http://127.0.0.1:8767/",
+  "checks": [
+    "real no_load and loaded replay with provenance",
+    "float and quant backend selection; board unavailable",
+    "report with158/802windows, baseline and confusion matrices",
+    "A1-A7passed; Bstageunverified/notstarted",
+    "two-column realCSV140rows preview and successful2window import with no truth/no accuracy",
+    "stale artifact UI rejected after integrity change"
+  ],
+  "note": "File chooser automation was slow; actual file preview and import succeeded. Browser testing does not imply board execution."
+}

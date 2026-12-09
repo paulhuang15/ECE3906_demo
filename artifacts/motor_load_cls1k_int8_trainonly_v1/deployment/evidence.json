@@ -1,0 +1,69 @@
+{
+  "status": "passed",
+  "model_id": "motor_load_cls1k_int8_trainonly_v1",
+  "compiled_source_model_sha256": "1115462c207d99d5b3c108b4141a4978cf7e018db9f9a256ad7fe44aabb54918",
+  "target": "c, ti-npu type=hard skip_normalize=true output_int=true",
+  "target_c_mcpu": "c28",
+  "source_run_id": "formal_raw128_v3",
+  "compiled_interface": {
+    "input_dtype": "int8",
+    "input_shape": [
+      1,
+      1,
+      128,
+      1
+    ],
+    "output_dtype": "int8",
+    "output_shape": [
+      1,
+      2
+    ],
+    "input_normalization": {
+      "bias": [
+        -1.3224177
+      ],
+      "scale": [
+        150.0
+      ],
+      "shift": [
+        5.0
+      ]
+    },
+    "input_formula": "clip(((int32_t)((raw_current_A + bias) * scale)) >> shift, -128, 127)",
+    "input_cast": "C int32 truncation toward zero; arithmetic right shift; saturate to int8",
+    "output_decode": {
+      "kind": "affine_quantized_logits",
+      "scale": 0.0625,
+      "zero_point": 0,
+      "evidence": "quantization.json"
+    },
+    "evidence": "deployment/tvmgen_default.h",
+    "board_execution": "not_verified",
+    "functions": [
+      "TI_NPU_init",
+      "tvmgen_default_run"
+    ],
+    "cpu_operators": [
+      "reshape",
+      "nn.pad"
+    ]
+  },
+  "compiler_static_memory": {
+    "code_bytes": 1122,
+    "ro_data_bytes": 1966,
+    "rw_data_bytes": 2208,
+    "total_bytes": 5296
+  },
+  "resource_semantics": "Compiler mod.a object section totals; excludes complete firmware/linker layout and is not measured on board.",
+  "firmware_link": "not_verified",
+  "board_execution": "not_verified",
+  "hashes": {
+    "compile.log": "f5d93ddc8cffa9b612ff45703aa6306ab8446768967e422ad1ce26220f084477",
+    "lib0.c": "abf231133b804cbca8109bdec642d9c2444025529ef791876ab327ecc9afabeb",
+    "lib1.c": "93f1f76f985056452d76fcc0a03c0bfa1a09f64cd91f09f674949d24922d5cca",
+    "lib2.c": "eb3f89788d57a43df898e8d95013e93bbd1df496469e79cc5d7ca08193ee4f24",
+    "mod.a": "b1b93de78d5bdf7898b800d026b0fa240c860cb6c8692e323f23c38502a0cdb4",
+    "ti_compiler_status.json": "3059975b723169db4f4197d09f3da3e20fb34011b9a34b6a91fcb10feefcfb61",
+    "tvmgen_default.h": "58e94abc80fc8adf1e4fb25b439d10d1ba5d08b27149a4abb9d57b0e44e49e74"
+  }
+}

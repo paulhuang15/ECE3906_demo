@@ -1,0 +1,55 @@
+# Local toolchains, downloads, caches, and intermediate training runs.
+/.tools/
+/.cache/
+/runs/
+
+# Superseded and incomplete model packages. Keep the current release intact.
+/artifacts/motor_load_cls1k_int8_v1/
+/artifacts/incomplete_packaging_trainonly_v1/
+
+# Keep selected provenance and verification records for instructor review.
+/logs/*
+!/logs/environment.json
+!/logs/compiler_extraction.json
+!/logs/browser_qa.json
+!/logs/formal_raw128_v3.config.yaml
+!/logs/formal_raw128_v3.status.json
+!/logs/formal_raw128_v3.log
+!/logs/tests_final.log
+!/logs/verification_final.log
+
+# Python environments and disposable test output.
+__pycache__/
+*.py[cod]
+/.venv/
+/venv/
+/env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+/htmlcov/
+
+# Machine-specific editor and operating-system files.
+/.idea/
+/.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+
+# Local credentials; sanitized example configuration may be committed.
+.env
+.env.*
+!.env.example
+!.env.sample
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Do not add blanket *.log, *.a, or *.onnx rules: the released model
+# manifest verifies these files, including deployment/compile.log and mod.a.

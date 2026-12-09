@@ -1,0 +1,583 @@
+{
+  "schema_version": 1,
+  "model_id": "motor_load_cls1k_int8_trainonly_v1",
+  "task_id": "public_motor_load",
+  "created_at": "2026-10-06T03:53:54.166354+00:00",
+  "class_names": [
+    "loaded",
+    "no_load"
+  ],
+  "metrics": [
+    {
+      "split": "train",
+      "backend": "ti_float_pc",
+      "window": {
+        "n": 412,
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "confusion_matrix": [
+          [
+            328,
+            0
+          ],
+          [
+            0,
+            84
+          ]
+        ],
+        "recall": {
+          "loaded": 1.0,
+          "no_load": 1.0
+        }
+      },
+      "run": {
+        "n": 206,
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "confusion_matrix": [
+          [
+            164,
+            0
+          ],
+          [
+            0,
+            42
+          ]
+        ],
+        "recall": {
+          "loaded": 1.0,
+          "no_load": 1.0
+        }
+      }
+    },
+    {
+      "split": "train",
+      "backend": "ti_quant_pc",
+      "window": {
+        "n": 412,
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "confusion_matrix": [
+          [
+            328,
+            0
+          ],
+          [
+            0,
+            84
+          ]
+        ],
+        "recall": {
+          "loaded": 1.0,
+          "no_load": 1.0
+        }
+      },
+      "run": {
+        "n": 206,
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "confusion_matrix": [
+          [
+            164,
+            0
+          ],
+          [
+            0,
+            42
+          ]
+        ],
+        "recall": {
+          "loaded": 1.0,
+          "no_load": 1.0
+        }
+      }
+    },
+    {
+      "split": "train",
+      "backend": "current_threshold",
+      "window": {
+        "n": 412,
+        "accuracy": 0.9854368932038835,
+        "balanced_accuracy": 0.9642857142857143,
+        "confusion_matrix": [
+          [
+            328,
+            0
+          ],
+          [
+            6,
+            78
+          ]
+        ],
+        "recall": {
+          "loaded": 1.0,
+          "no_load": 0.9285714285714286
+        }
+      },
+      "run": {
+        "n": 206,
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "confusion_matrix": [
+          [
+            164,
+            0
+          ],
+          [
+            0,
+            42
+          ]
+        ],
+        "recall": {
+          "loaded": 1.0,
+          "no_load": 1.0
+        }
+      }
+    },
+    {
+      "split": "validation",
+      "backend": "ti_float_pc",
+      "window": {
+        "n": 136,
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "confusion_matrix": [
+          [
+            108,
+            0
+          ],
+          [
+            0,
+            28
+          ]
+        ],
+        "recall": {
+          "loaded": 1.0,
+          "no_load": 1.0
+        }
+      },
+      "run": {
+        "n": 68,
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "confusion_matrix": [
+          [
+            54,
+            0
+          ],
+          [
+            0,
+            14
+          ]
+        ],
+        "recall": {
+          "loaded": 1.0,
+          "no_load": 1.0
+        }
+      }
+    },
+    {
+      "split": "validation",
+      "backend": "ti_quant_pc",
+      "window": {
+        "n": 136,
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "confusion_matrix": [
+          [
+            108,
+            0
+          ],
+          [
+            0,
+            28
+          ]
+        ],
+        "recall": {
+          "loaded": 1.0,
+          "no_load": 1.0
+        }
+      },
+      "run": {
+        "n": 68,
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "confusion_matrix": [
+          [
+            54,
+            0
+          ],
+          [
+            0,
+            14
+          ]
+        ],
+        "recall": {
+          "loaded": 1.0,
+          "no_load": 1.0
+        }
+      }
+    },
+    {
+      "split": "validation",
+      "backend": "current_threshold",
+      "window": {
+        "n": 136,
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "confusion_matrix": [
+          [
+            108,
+            0
+          ],
+          [
+            0,
+            28
+          ]
+        ],
+        "recall": {
+          "loaded": 1.0,
+          "no_load": 1.0
+        }
+      },
+      "run": {
+        "n": 68,
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "confusion_matrix": [
+          [
+            54,
+            0
+          ],
+          [
+            0,
+            14
+          ]
+        ],
+        "recall": {
+          "loaded": 1.0,
+          "no_load": 1.0
+        }
+      }
+    },
+    {
+      "split": "test",
+      "backend": "ti_float_pc",
+      "window": {
+        "n": 158,
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "confusion_matrix": [
+          [
+            130,
+            0
+          ],
+          [
+            0,
+            28
+          ]
+        ],
+        "recall": {
+          "loaded": 1.0,
+          "no_load": 1.0
+        }
+      },
+      "run": {
+        "n": 79,
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "confusion_matrix": [
+          [
+            65,
+            0
+          ],
+          [
+            0,
+            14
+          ]
+        ],
+        "recall": {
+          "loaded": 1.0,
+          "no_load": 1.0
+        }
+      }
+    },
+    {
+      "split": "test",
+      "backend": "ti_quant_pc",
+      "window": {
+        "n": 158,
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "confusion_matrix": [
+          [
+            130,
+            0
+          ],
+          [
+            0,
+            28
+          ]
+        ],
+        "recall": {
+          "loaded": 1.0,
+          "no_load": 1.0
+        }
+      },
+      "run": {
+        "n": 79,
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "confusion_matrix": [
+          [
+            65,
+            0
+          ],
+          [
+            0,
+            14
+          ]
+        ],
+        "recall": {
+          "loaded": 1.0,
+          "no_load": 1.0
+        }
+      }
+    },
+    {
+      "split": "test",
+      "backend": "current_threshold",
+      "window": {
+        "n": 158,
+        "accuracy": 0.9873417721518988,
+        "balanced_accuracy": 0.9642857142857143,
+        "confusion_matrix": [
+          [
+            130,
+            0
+          ],
+          [
+            2,
+            26
+          ]
+        ],
+        "recall": {
+          "loaded": 1.0,
+          "no_load": 0.9285714285714286
+        }
+      },
+      "run": {
+        "n": 79,
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "confusion_matrix": [
+          [
+            65,
+            0
+          ],
+          [
+            0,
+            14
+          ]
+        ],
+        "recall": {
+          "loaded": 1.0,
+          "no_load": 1.0
+        }
+      }
+    },
+    {
+      "split": "transfer_test",
+      "backend": "ti_float_pc",
+      "window": {
+        "n": 802,
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "confusion_matrix": [
+          [
+            630,
+            0
+          ],
+          [
+            0,
+            172
+          ]
+        ],
+        "recall": {
+          "loaded": 1.0,
+          "no_load": 1.0
+        }
+      },
+      "run": {
+        "n": 401,
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "confusion_matrix": [
+          [
+            315,
+            0
+          ],
+          [
+            0,
+            86
+          ]
+        ],
+        "recall": {
+          "loaded": 1.0,
+          "no_load": 1.0
+        }
+      }
+    },
+    {
+      "split": "transfer_test",
+      "backend": "ti_quant_pc",
+      "window": {
+        "n": 802,
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "confusion_matrix": [
+          [
+            630,
+            0
+          ],
+          [
+            0,
+            172
+          ]
+        ],
+        "recall": {
+          "loaded": 1.0,
+          "no_load": 1.0
+        }
+      },
+      "run": {
+        "n": 401,
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "confusion_matrix": [
+          [
+            315,
+            0
+          ],
+          [
+            0,
+            86
+          ]
+        ],
+        "recall": {
+          "loaded": 1.0,
+          "no_load": 1.0
+        }
+      }
+    },
+    {
+      "split": "transfer_test",
+      "backend": "current_threshold",
+      "window": {
+        "n": 802,
+        "accuracy": 0.9975062344139651,
+        "balanced_accuracy": 0.9941860465116279,
+        "confusion_matrix": [
+          [
+            630,
+            0
+          ],
+          [
+            2,
+            170
+          ]
+        ],
+        "recall": {
+          "loaded": 1.0,
+          "no_load": 0.9883720930232558
+        }
+      },
+      "run": {
+        "n": 401,
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "confusion_matrix": [
+          [
+            315,
+            0
+          ],
+          [
+            0,
+            86
+          ]
+        ],
+        "recall": {
+          "loaded": 1.0,
+          "no_load": 1.0
+        }
+      }
+    }
+  ],
+  "counts": {
+    "train": {
+      "runs": 206,
+      "windows": 412
+    },
+    "validation": {
+      "runs": 68,
+      "windows": 136
+    },
+    "test": {
+      "runs": 79,
+      "windows": 158
+    },
+    "transfer_test": {
+      "runs": 401,
+      "windows": 802
+    }
+  },
+  "baseline": {
+    "method": "mean_current_threshold",
+    "threshold_A": 1.2373046875,
+    "candidate_source": "train window means",
+    "selection_split": "validation",
+    "selection_metric": "balanced_accuracy_then_accuracy_then_lower_threshold",
+    "validation": {
+      "n": 136,
+      "accuracy": 1.0,
+      "balanced_accuracy": 1.0,
+      "confusion_matrix": [
+        [
+          108,
+          0
+        ],
+        [
+          0,
+          28
+        ]
+      ],
+      "recall": {
+        "loaded": 1.0,
+        "no_load": 1.0
+      }
+    },
+    "input_signals": [
+      "current_A"
+    ],
+    "window_samples": 128,
+    "stride_samples": 10
+  },
+  "run_aggregation": "mean decoded softmax scores over complete windows; threshold baseline averages same window means",
+  "quantization_comparison": {
+    "heldout_windows": 960,
+    "class_disagreements": 0
+  },
+  "ti_exported_golden_verification": {
+    "vectors": 4,
+    "max_raw_output_error": 0.0,
+    "status": "passed"
+  },
+  "limitations": [
+    "公开数据只有负载标签，不是夹物识别测试。",
+    "重叠窗口不是独立实验。",
+    "128 点在 100 Hz 下为 1.28 秒历史长度，不等于实测事件响应时延。",
+    "发布方原始滤波的因果性未经核实。",
+    "没有板端执行、RAM/Flash、机械动作或时延实测。"
+  ],
+  "error_cases": []
+}

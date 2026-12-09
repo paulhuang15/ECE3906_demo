@@ -1,0 +1,50 @@
+# Formal model: 100 float epochs, TI ModelMaker derives 20 QAT epochs at lr/100.
+# Input stays in physical amperes; no learned scaling or per-window normalization.
+common:
+  task_type: generic_timeseries_classification
+  target_device: F28P55
+  projects_path: runs
+  generic_model: false
+dataset:
+  dataset_name: motor_load_ti_v1
+  input_data_path: data/ti_dataset
+  data_dir: classes
+  annotation_dir: annotations
+  annotation_prefix: instances
+  split_names: [train, val, test]
+data_processing_feature_extraction:
+  feature_extraction_name: null
+  data_proc_transforms: [SimpleWindow]
+  feat_ext_transform: []
+  variables: 1
+  sampling_rate: 100
+  new_sr: 100
+  frame_size: 128
+  stride_size: 0.078125
+  feature_size_per_frame: 128
+  num_frame_concat: 1
+  dc_remove: false
+  scale: null
+training:
+  model_name: CLS_1k_NPU
+  training_epochs: 100
+  batch_size: 32
+  learning_rate: 0.01
+  optimizer: adam
+  weight_decay: 0.0001
+  num_gpus: 0
+  training_device: cpu
+  distributed: false
+  quantization: 2
+  quantization_method: QAT
+  quantization_weight_bitwidth: 8
+  quantization_activation_bitwidth: 8
+  auto_quantization: false
+  output_int: true
+testing:
+  enable: true
+  device_inference: false
+compilation:
+  enable: true
+  compile_preset_name: default_preset
+  keep_libc_files: true

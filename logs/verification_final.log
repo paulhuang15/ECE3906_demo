@@ -1,0 +1,50 @@
+{
+  "model_id": "motor_load_cls1k_int8_trainonly_v1",
+  "created_at": "2026-10-06T03:57:35.448031+00:00",
+  "status": "passed",
+  "checks": [
+    {
+      "check": "/api/data",
+      "status": "passed"
+    },
+    {
+      "check": "/api/report",
+      "status": "passed"
+    },
+    {
+      "check": "/api/backends",
+      "status": "passed"
+    },
+    {
+      "check": "/api/deployment",
+      "status": "passed"
+    },
+    {
+      "check": "/api/manifest",
+      "status": "passed"
+    },
+    {
+      "check": "/api/health",
+      "status": "passed"
+    },
+    {
+      "check": "golden_vs_runtime_vs_HTTP_vs_two_column_import",
+      "status": "passed",
+      "vectors": 8,
+      "comparison": "exact raw outputs; same float32 inputs; quant integer logits decoded by verified affine scale"
+    },
+    {
+      "check": "invalid_length_and_sampling_rate_rejected",
+      "status": "passed"
+    },
+    {
+      "check": "ordinary_service_startup_and_requests_do_not_modify_artifacts",
+      "status": "passed"
+    }
+  ],
+  "model_hashes": {
+    "float.onnx": "9f3b7b7aca7f8748f4e48da2335265da567a4fb4247d7ae13f87658899fd56f4",
+    "quant.onnx": "1115462c207d99d5b3c108b4141a4978cf7e018db9f9a256ad7fe44aabb54918"
+  },
+  "board_execution": "not_verified"
+}

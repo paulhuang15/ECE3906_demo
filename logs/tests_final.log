@@ -1,0 +1,39 @@
+test_causal_windows_are_complete_and_never_cross_runs (test_data.DatasetIntegrityTests) ... ok
+test_content_hashes_detect_stale_outputs (test_data.DatasetIntegrityTests) ... ok
+test_csv_and_records_preserve_raw_current_time_and_physical_units (test_data.DatasetIntegrityTests) ... ok
+test_fixed_lists_cover_exact_splits_and_transfer_is_separate (test_data.DatasetIntegrityTests) ... ok
+test_new_class_indices_do_not_inherit_legacy_binary_convention (test_data.DatasetIntegrityTests) ... ok
+test_original_experiment_identity_and_split_are_inherited (test_data.DatasetIntegrityTests) ... ok
+test_output_escape_is_rejected (test_data.DatasetIntegrityTests) ... ok
+test_exact_physical_float32_input (test_runtime.InputContractTests) ... ok
+test_import_rejects_short_nan_bad_timestamps (test_runtime.InputContractTests) ... ok
+test_integer_output_is_dequantized_before_softmax (test_runtime.InputContractTests) ... ok
+test_invalid_input_is_never_normal (test_runtime.InputContractTests) ... ok
+test_two_column_import_and_units (test_runtime.InputContractTests) ... ok
+test_board_is_unavailable (test_runtime.PublishedModelTests) ... ok
+test_golden_vectors_match_service_runtime (test_runtime.PublishedModelTests) ... ok
+test_backend_provenance_and_board_disabled (test_server.ServerIntegrationTest) ... ok
+test_current_only_preview_and_import_matches_live_windows (test_server.ServerIntegrationTest) ... ok
+test_live_result_matches_direct_runtime (test_server.ServerIntegrationTest) ... ok
+test_local_only_and_static_allowlist (test_server.ServerIntegrationTest) ... ok
+test_rejects_invalid_inputs_without_predictions (test_server.ServerIntegrationTest) ... ok
+test_report_is_new_model_with_independent_splits (test_server.ServerIntegrationTest) ... ok
+test_static_and_versioned_data (test_server.ServerIntegrationTest) ... ok
+test_voltage_is_optional_and_never_changes_model_input (test_server.ServerIntegrationTest) ... ok
+test_board_declaration_does_not_prove_board_execution (test_telemetry.TelemetryTests) ... ok
+test_class_index_and_name_respect_new_task_mapping (test_telemetry.TelemetryTests) ... ok
+test_invalid_input_has_no_default_normal_class (test_telemetry.TelemetryTests) ... ok
+test_model_binding_rejects_wrong_hash_version_or_decoder (test_telemetry.TelemetryTests) ... ok
+test_nonfinite_out_of_range_fractional_raw_values_rejected (test_telemetry.TelemetryTests) ... ok
+test_pinch_contact_requires_separate_truth_source (test_telemetry.TelemetryTests) ... ok
+test_public_load_task_rejects_pinch_truth (test_telemetry.TelemetryTests) ... ok
+test_repeated_sequence_and_clock_reset_need_new_session (test_telemetry.TelemetryTests) ... ok
+test_source_and_location_cannot_conflict (test_telemetry.TelemetryTests) ... ok
+test_synthetic_example_is_only_format_evidence (test_telemetry.TelemetryTests) ... ok
+test_unknown_fields_bad_units_bool_sequence_and_empty_stream_rejected (test_telemetry.TelemetryTests) ... ok
+test_valid_input_rejects_quality_faults_and_short_windows (test_telemetry.TelemetryTests) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 9.876s
+
+OK

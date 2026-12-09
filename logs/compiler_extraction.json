@@ -1,0 +1,8 @@
+{
+  "source_url": "https://www.ti.com/tool/download/C2000-CGT/25.11.1.LTS",
+  "installer_sha256": "2e269e4c07cb8b6e122d3d0519efbe673478b953b02b77f0fb7c3c33c68810fa",
+  "method": "Unencrypted CookFS archive extraction; installer never executed",
+  "reader_source": "https://github.com/Tatsh/dade",
+  "files": 1393,
+  "directory": "C:\\ece3906\\3906test by TI\\.tools\\ti-cgt-c2000_25.11.1.LTS"
+}

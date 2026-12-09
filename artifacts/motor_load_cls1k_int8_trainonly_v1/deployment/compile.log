@@ -1,0 +1,64 @@
+   INFO: root                : TinyVerse Toolchain Version: 01_04_00
+   INFO: root                : Script: ..\.conda-ti310\lib\site-packages\tinyml_tinyverse\references\common\compilation.py
+   INFO: root                : Target: c, ti-npu type=hard skip_normalize=true output_int=true
+   INFO: root                : Compilation settings - skip_normalize: True ('false' for float models, 'true' otherwise)
+   INFO: root                : Compilation settings - output_int: True ('false' for float models, 'true/false' otherwise)
+   INFO: root                : Compilation settings - ti-npu type: hard ('soft' for float models/generic quantized models, 'soft/hard' otherwise)
+   INFO: root.gen_artifacts  : Changing directory to: C:\ece3906\3906test by TI\runs\motor_load_ti_v1\run\formal_raw128_v3\compilation
+   INFO: root.gen_artifacts  : Calling TVM to generate artifacts: 
+   INFO: ti_mcu_nnc          :  ============================================================
+   INFO: ti_mcu_nnc          :  TI NPU Offloading Report
+   INFO: ti_mcu_nnc          :  ============================================================
+   INFO: ti_mcu_nnc          :  
+   INFO: ti_mcu_nnc          :  LAYER/OPERATOR COUNT SUMMARY
+   INFO: ti_mcu_nnc          :  ============================================================
+   INFO: ti_mcu_nnc          : 
+   INFO: ti_mcu_nnc          :  Layer Patterns Offloaded
+   INFO: ti_mcu_nnc          :  ------------------------------------------------------------
+   INFO: ti_mcu_nnc          :  Layer Pattern                                    Count     
+   INFO: ti_mcu_nnc          :  ------------------------------------------------------------
+   INFO: ti_mcu_nnc          :  FCONV                                            1         
+   INFO: ti_mcu_nnc          :  GCONV                                            2         
+   INFO: ti_mcu_nnc          :  MAXPOOL                                          1         
+   INFO: ti_mcu_nnc          :  AVGPOOL                                          1         
+   INFO: ti_mcu_nnc          :  FC                                               1         
+   INFO: ti_mcu_nnc          : 
+   INFO: ti_mcu_nnc          :  Operators not Offloaded
+   INFO: ti_mcu_nnc          :  ------------------------------------------------------------
+   INFO: ti_mcu_nnc          :  Operator                                         Count     
+   INFO: ti_mcu_nnc          :  ------------------------------------------------------------
+   INFO: ti_mcu_nnc          :  reshape                                          1         
+   INFO: ti_mcu_nnc          :  nn.pad                                           1         
+   INFO: ti_mcu_nnc          : 
+   INFO: ti_mcu_nnc          :  ============================================================
+   INFO: ti_mcu_nnc          : 
+   INFO: ti_mcu_nnc          : 
+   INFO: ti_mcu_nnc          :  MODEL PARTITION - TOPOLOGICAL VIEW
+   INFO: ti_mcu_nnc          :  ============================================================
+   INFO: ti_mcu_nnc          :  Layer/Operator                                   Offloaded 
+   INFO: ti_mcu_nnc          :  ------------------------------------------------------------
+   INFO: ti_mcu_nnc          :  Input
+   INFO: ti_mcu_nnc          :  reshape                                          [ ]       
+   INFO: ti_mcu_nnc          :  nn.pad                                           [ ]       
+   INFO: ti_mcu_nnc          :  FCONV                                            [X]       
+   INFO: ti_mcu_nnc          :  GCONV                                            [X]       
+   INFO: ti_mcu_nnc          :  MAXPOOL                                          [X]       
+   INFO: ti_mcu_nnc          :  GCONV                                            [X]       
+   INFO: ti_mcu_nnc          :  AVGPOOL                                          [X]       
+   INFO: ti_mcu_nnc          :  FC                                               [X]       
+   INFO: ti_mcu_nnc          :  Output
+   INFO: ti_mcu_nnc          :  ============================================================
+   INFO: ti_mcu_nnc          : 
+   INFO: ti_mcu_nnc          :  ============================================================
+   INFO: ti_mcu_nnc          :  TI Model Library Memory Usage (mod.a)
+   INFO: ti_mcu_nnc          :  ============================================================
+   INFO: ti_mcu_nnc          :  Code:                      1122 bytes (    1.10 KB)
+   INFO: ti_mcu_nnc          :  RO Data:                   1966 bytes (    1.92 KB)
+   INFO: ti_mcu_nnc          :  RW Data:                   2208 bytes (    2.16 KB)
+   INFO: ti_mcu_nnc          :  Total:                     5296 bytes (    5.17 KB)
+   INFO: ti_mcu_nnc          :  ============================================================
+   INFO: TVMC                :  TI memory calculation completed successfully
+   INFO: root.gen_artifacts  : Changing directory back to: C:\ece3906\3906test by TI
+   INFO: root.remove_intermittent_files: Removing intermittent files from: C:\ece3906\3906test by TI\runs\motor_load_ti_v1\run\formal_raw128_v3\compilation
+
+SUCCESS: ModelMaker - Compilation completed.

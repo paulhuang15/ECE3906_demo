@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "status": "passed",
+  "runtime": "installed TI GenericTSDataset.prepare",
+  "loader_path": "C:\\ece3906\\.conda-ti310\\lib\\site-packages\\tinyml_tinyverse\\common\\datasets\\timeseries_dataset.py",
+  "loader_sha256": "42b97e0cef2e46b5b6e7f0c5bfb08f00cb13dc1acd96389f650438870a1861ff",
+  "comparison": "Exact float32 equality for every sample, label and retained window; no normalization, padding or cross-run windows.",
+  "preparation": {
+    "transforms": [
+      "SimpleWindow"
+    ],
+    "variables": 1,
+    "frame_size": 128,
+    "stride_size": 0.078125,
+    "keep_short_tails": false,
+    "scale": null
+  },
+  "splits": {
+    "train": {
+      "windows": 412,
+      "shape": [
+        412,
+        1,
+        128,
+        1
+      ],
+      "class_to_index": {
+        "loaded": 0,
+        "no_load": 1
+      },
+      "max_absolute_float32_error": 0.0,
+      "window_ids_sha256": "226770f04766dec34d627520a4f95eba52035f910263da4f17cac2405d009ef9"
+    },
+    "validation": {
+      "windows": 136,
+      "shape": [
+        136,
+        1,
+        128,
+        1
+      ],
+      "class_to_index": {
+        "loaded": 0,
+        "no_load": 1
+      },
+      "max_absolute_float32_error": 0.0,
+      "window_ids_sha256": "cbae4a7e33e99c1f194269f22f13abe4092e32c483268cfbb142d907f78860ae"
+    },
+    "test": {
+      "windows": 158,
+      "shape": [
+        158,
+        1,
+        128,
+        1
+      ],
+      "class_to_index": {
+        "loaded": 0,
+        "no_load": 1
+      },
+      "max_absolute_float32_error": 0.0,
+      "window_ids_sha256": "182580e2d72d1e81fad684aa38a986ccf0e655d7369a3427c3677df754fc4ff4"
+    }
+  },
+  "records_sha256": "f3824d1883d8b168c42962f05a42f79eb74010b55e23fb336427350da79a768c",
+  "window_manifest_sha256": "24e9c37ea0260ff73cd3f312e8e5b87cc41a633cd8dee42e80c84489e65ee996"
+}

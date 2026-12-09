@@ -1,0 +1,35 @@
+{
+  "run_name": "formal_raw128_v3",
+  "run_root": "C:\\ece3906\\3906test by TI\\runs\\motor_load_ti_v1\\run\\formal_raw128_v3",
+  "status": "passed",
+  "config_path": "C:\\ece3906\\3906test by TI\\logs\\formal_raw128_v3.config.yaml",
+  "config_sha256": "737775fd2e250517d39636479cdcdcb494281a44f6ba0d4709c4fa2c74f7bbf2",
+  "source_config_sha256": "368ec4a400067d4b09a593c5635939affcc17e367113f36b559b625d62327f27",
+  "split_sha256": {
+    "instances_train_list.txt": "468dc05442aafba3d245035187a9498dd2a72ce09bccfa2d6f8d5907a2ccaf9b",
+    "instances_val_list.txt": "7b68fbf4c2026edfa026c13ae28ea6b5c46bcdbcc6ca8080d7853be7edd05876",
+    "instances_test_list.txt": "09ee12ae132bc2d8415b1e087b7632880e41342c53d4d3e7e75c3a7de3aed46f"
+  },
+  "log_path": "C:\\ece3906\\3906test by TI\\logs\\formal_raw128_v3.log",
+  "returncode": 0,
+  "stages": {
+    "float_training": "passed",
+    "tinpu_qat": "passed",
+    "npu_compilation": "passed",
+    "board_execution": "not_verified"
+  },
+  "artifacts": {
+    "compilation\\artifacts\\mod.a": "b1b93de78d5bdf7898b800d026b0fa240c860cb6c8692e323f23c38502a0cdb4",
+    "compilation\\artifacts\\tvmgen_default.h": "58e94abc80fc8adf1e4fb25b439d10d1ba5d08b27149a4abb9d57b0e44e49e74",
+    "training\\base\\checkpoint.pth": "4061ace2d1082ac6218426be9209f9f63d3429b6bea761ff6ccaf750067e3fcd",
+    "training\\base\\model.onnx": "9f3b7b7aca7f8748f4e48da2335265da567a4fb4247d7ae13f87658899fd56f4",
+    "training\\base\\model_aux.h": "439152ced17acfb23d9594021c7b72643c41a875a0962720cac701fc1d68b4ec",
+    "training\\base\\golden_vectors\\user_input_config.h": "65030c6c50d9beb51328470e9d9cd4a70f02e87b89a1cbaab6190613d47397b0",
+    "training\\quantization\\checkpoint.pth": "ba0527f44f8b4841846e2b0ecdae23cf81cba55ef449633d2d427c05355c8439",
+    "training\\quantization\\model.onnx": "1115462c207d99d5b3c108b4141a4978cf7e018db9f9a256ad7fe44aabb54918",
+    "training\\quantization\\model_aux.h": "439152ced17acfb23d9594021c7b72643c41a875a0962720cac701fc1d68b4ec",
+    "training\\quantization\\model_ts.pth": "8f48c00de024648606cf598247130c5d81919048b45774341432f46f2c864fe6",
+    "training\\quantization\\golden_vectors\\user_input_config.h": "a1e4bd1320c008fc99b26bf21d18682b659936cb4f2a55c003001ce6eef51e9f"
+  },
+  "compilation_evidence": "C:\\ece3906\\3906test by TI\\runs\\motor_load_ti_v1\\run\\formal_raw128_v3\\compilation\\compile_evidence.json"
+}

@@ -1,0 +1,2112 @@
+Command: C:\ece3906\.conda-ti310\python.exe -B "C:\ece3906\3906test by TI\scripts\run_ti.py" --child --config "C:\ece3906\3906test by TI\logs\formal_raw128_v3.config.yaml"
+Launcher: seed uses TI Tinyverse default 42; worker count 0 on Windows; 2 CPU threads.
+---------------------------------------------------------------------
+Run Name: formal_raw128_v3
+- Model: CLS_1k_NPU
+- TargetDevices & Estimated Inference Times (us): {'F280013': 14463, 'F280015': 14463, 'F28003': 14463, 'F28004': 17356, 'F2837': 14463, 'F28P65': 8678, 'F28P55': 1257, 'F29H85': 'TBD', 'F29P58': 'TBD', 'F29P32': 'TBD', 'MSPM0G3507': 'TBD', 'MSPM0G3519': 'TBD', 'MSPM0G5187': 'TBD', 'MSPM33C32': 'TBD', 'AM13E2': 'TBD', 'CC2755': 'TBD', 'CC1312': 'TBD', 'CC1314': 'TBD', 'CC1352': 'TBD', 'CC1354': 'TBD', 'CC35X1': 'TBD', 'AM263': 'TBD', 'AM263P': 'TBD', 'AM261': 'TBD'}
+- TargetDevices & Estimated SRAM Usage (bytes): {'F280013': 12320, 'F280015': 12320, 'F28003': 12320, 'F28004': 12320, 'F2837': 12320, 'F28P65': 12320, 'F28P55': 6250, 'F29H85': 'TBD', 'F29P58': 'TBD', 'F29P32': 'TBD', 'MSPM0G3507': 'TBD', 'MSPM0G3519': 'TBD', 'MSPM0G5187': 'TBD', 'MSPM33C32': 'TBD', 'AM13E2': 'TBD', 'CC2755': 'TBD', 'CC1312': 'TBD', 'CC1314': 'TBD', 'CC1352': 'TBD', 'CC1354': 'TBD', 'CC35X1': 'TBD', 'AM263': 'TBD', 'AM263P': 'TBD', 'AM261': 'TBD'}
+- TargetDevices & Estimated Flash Usage (bytes): {'F280013': 3242, 'F280015': 3242, 'F28003': 3242, 'F28004': 3242, 'F2837': 3242, 'F28P65': 3242, 'F28P55': 3467, 'F29H85': 'TBD', 'F29P58': 'TBD', 'F29P32': 'TBD', 'MSPM0G3507': 'TBD', 'MSPM0G3519': 'TBD', 'MSPM0G5187': 'TBD', 'MSPM33C32': 'TBD', 'AM13E2': 'TBD', 'CC2755': 'TBD', 'CC1312': 'TBD', 'CC1314': 'TBD', 'CC1352': 'TBD', 'CC1354': 'TBD', 'CC35X1': 'TBD', 'AM263': 'TBD', 'AM263P': 'TBD', 'AM261': 'TBD'}
+- This model can be compiled for the above device(s).
+---------------------------------------------------------------------
+Using user-specified data_dir='classes'
+assuming the given download_url is a valid path: 
+assuming the given download_url is a valid path: C:\ece3906\3906test by TI\data\ti_dataset
+Run params is at: C:\ece3906\3906test by TI\runs\motor_load_ti_v1\run\formal_raw128_v3\run.yaml
+   INFO: root.main           : TinyVerse Toolchain Version: 01_04_00
+   INFO: root.main           : Script: ..\.conda-ti310\lib\site-packages\tinyml_tinyverse\references\timeseries_classification\train.py
+Not using distributed mode
+   INFO: root.load_data      : Loading data
+   INFO: root.load_data      : Loading training data
+   INFO: root.GenericTSDataset: feat_ext_store_dir has been defaulted to: C:\ece3906\3906test by TI\runs\motor_load_ti_v1\run\formal_raw128_v3\training\base\feat_ext_data
+   INFO: root.utils.CDR      : Creating directory: C:\ece3906\3906test by TI\runs\motor_load_ti_v1\run\formal_raw128_v3\training\base\feat_ext_data
+  0%|          | 0/206 [00:00<?, ?it/s]  6%|▌         | 12/206 [00:00<00:01, 105.69it/s] 14%|█▎        | 28/206 [00:00<00:01, 133.99it/s] 20%|██        | 42/206 [00:00<00:01, 127.82it/s] 30%|███       | 62/206 [00:00<00:00, 152.31it/s] 38%|███▊      | 78/206 [00:00<00:00, 150.60it/s] 46%|████▌     | 95/206 [00:00<00:00, 156.84it/s] 54%|█████▍    | 111/206 [00:00<00:00, 153.46it/s] 62%|██████▏   | 127/206 [00:00<00:00, 141.69it/s] 70%|██████▉   | 144/206 [00:00<00:00, 149.61it/s] 79%|███████▊  | 162/206 [00:01<00:00, 156.25it/s] 86%|████████▋ | 178/206 [00:01<00:00, 150.29it/s] 95%|█████████▌| 196/206 [00:01<00:00, 157.98it/s]100%|██████████| 206/206 [00:01<00:00, 149.67it/s]
+   INFO: root.load_data      : Took 1.39 seconds
+   INFO: root.load_data      : Loading validation data
+   INFO: root.GenericTSDataset: feat_ext_store_dir has been defaulted to: C:\ece3906\3906test by TI\runs\motor_load_ti_v1\run\formal_raw128_v3\training\base\feat_ext_data
+   INFO: root.utils.CDR      : directory exists: C:\ece3906\3906test by TI\runs\motor_load_ti_v1\run\formal_raw128_v3\training\base\feat_ext_data
+  0%|          | 0/68 [00:00<?, ?it/s] 28%|██▊       | 19/68 [00:00<00:00, 183.06it/s] 56%|█████▌    | 38/68 [00:00<00:00, 154.95it/s] 82%|████████▏ | 56/68 [00:00<00:00, 161.66it/s]100%|██████████| 68/68 [00:00<00:00, 163.40it/s]
+   INFO: root.load_data      : Took 0.42 seconds
+   INFO: root.load_data      : 
+Creating data loaders
+   INFO: root.load_data      : Train Data: target count: 412 : Split Up: loaded(0): 328 ;	no_load(1): 84 
+   INFO: root.load_data      : Val Data: target count: 136 : Split Up: loaded(0): 108 ;	no_load(1): 28 
+   INFO: root.utils.plot_feature_components_graph: Feature Components Graph is at: C:\ece3906\3906test by TI\runs\motor_load_ti_v1\run\formal_raw128_v3\training\base\pca_on_feature_extracted_train_data.png
+   INFO: root.utils.plot_feature_components_graph: Feature Components Graph is at: C:\ece3906\3906test by TI\runs\motor_load_ti_v1\run\formal_raw128_v3\training\base\pca_on_feature_extracted_validation_data.png
+   INFO: root.main           : Loading data:
+   INFO: root.main           : Creating model
+   INFO: root.main           : Start training
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [0]  [ 0/13]  eta: 0:00:00  lr: 0.0001  samples/s: 1457.8056360691671  loss: 0.6806 (0.6806)  acc1: 50.0000 (50.0000)  time: 0.0235  data: 0.0015
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [0] Total time: 0:00:00
+C:\ece3906\.conda-ti310\lib\site-packages\torch\optim\lr_scheduler.py:198: UserWarning: The epoch parameter in `scheduler.step()` was not necessary and is being deprecated where possible. Please use `scheduler.step()` to step the scheduler. During the deprecation, if epoch is different from None, the closed form is used instead of the new chainable form, where available. Please open an issue if you are unable to replicate your use case: https://github.com/pytorch/pytorch/issues/new/choose.
+  warnings.warn(EPOCH_DEPRECATION_WARNING, UserWarning)
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.6035 (0.6035)  acc1: 75.0000 (75.0000)  f1: 0.7500 (0.7500)  time: 0.0799  data: 0.0012
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 79.412
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 0.794
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 0.666
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                28 |                 0 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 0: 79.41 (Val accuracy) >= 0.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [1]  [ 0/13]  eta: 0:00:00  lr: 0.01  samples/s: 2852.1261751297043  loss: 0.6989 (0.6989)  acc1: 40.6250 (40.6250)  time: 0.0124  data: 0.0012
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [1] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.3215 (0.3215)  acc1: 87.5000 (87.5000)  f1: 0.8750 (0.8750)  time: 0.0057  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 97.059
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 0.971
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               104 |                 4 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 1: 97.06 (Val accuracy) >= 79.41 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [2]  [ 0/13]  eta: 0:00:00  lr: 0.009997482711915926  samples/s: 2267.2523703785214  loss: 0.1362 (0.1362)  acc1: 100.0000 (100.0000)  time: 0.0151  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [2] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0541 (0.0541)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0054  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 2: 100.00 (Val accuracy) >= 97.06 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [3]  [ 0/13]  eta: 0:00:00  lr: 0.009989933382359421  samples/s: 2893.67550068689  loss: 0.0370 (0.0370)  acc1: 100.0000 (100.0000)  time: 0.0119  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [3] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.3458 (0.3458)  acc1: 75.0000 (75.0000)  f1: 0.7500 (0.7500)  time: 0.0050  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 79.412
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 0.794
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 0.986
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                28 |                 0 |
++-----------------+-------------------+-------------------+
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [4]  [ 0/13]  eta: 0:00:00  lr: 0.009977359612865423  samples/s: 3256.6328372469175  loss: 0.0212 (0.0212)  acc1: 100.0000 (100.0000)  time: 0.0108  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [4] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0111 (0.0111)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0053  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 4: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [5]  [ 0/13]  eta: 0:00:00  lr: 0.009959774064153977  samples/s: 2953.2555113638246  loss: 0.0129 (0.0129)  acc1: 100.0000 (100.0000)  time: 0.0117  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [5] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0139 (0.0139)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0050  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 5: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [6]  [ 0/13]  eta: 0:00:00  lr: 0.009937194443381972  samples/s: 2566.40574732868  loss: 0.0032 (0.0032)  acc1: 100.0000 (100.0000)  time: 0.0134  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [6] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0013 (0.0013)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0049  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 6: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [7]  [ 0/13]  eta: 0:00:00  lr: 0.009909643486313534  samples/s: 3003.7640980798515  loss: 0.0032 (0.0032)  acc1: 100.0000 (100.0000)  time: 0.0115  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [7] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0014 (0.0014)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0054  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 7: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [8]  [ 0/13]  eta: 0:00:00  lr: 0.009877148934427038  samples/s: 2686.795240598442  loss: 0.0034 (0.0034)  acc1: 100.0000 (100.0000)  time: 0.0128  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [8] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0010 (0.0010)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0052  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 8: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [9]  [ 0/13]  eta: 0:00:00  lr: 0.009839743506981784  samples/s: 2813.7804940101787  loss: 0.0021 (0.0021)  acc1: 100.0000 (100.0000)  time: 0.0123  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [9] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0011 (0.0011)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0055  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 9: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [10]  [ 0/13]  eta: 0:00:00  lr: 0.00979746486807249  samples/s: 2610.966053958055  loss: 0.0035 (0.0035)  acc1: 100.0000 (100.0000)  time: 0.0132  data: 0.0010
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [10] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0009 (0.0009)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0050  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 10: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [11]  [ 0/13]  eta: 0:00:00  lr: 0.009750355588704728  samples/s: 2609.645902532325  loss: 0.0035 (0.0035)  acc1: 100.0000 (100.0000)  time: 0.0132  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [11] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0007 (0.0007)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0054  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 11: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [12]  [ 0/13]  eta: 0:00:00  lr: 0.009698463103929543  samples/s: 2708.5131883490303  loss: 0.0012 (0.0012)  acc1: 100.0000 (100.0000)  time: 0.0129  data: 0.0011
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [12] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0010 (0.0010)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0053  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 12: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [13]  [ 0/13]  eta: 0:00:00  lr: 0.009641839665080363  samples/s: 2818.1417961999437  loss: 0.0008 (0.0008)  acc1: 100.0000 (100.0000)  time: 0.0125  data: 0.0011
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [13] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0006 (0.0006)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0052  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 13: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [14]  [ 0/13]  eta: 0:00:00  lr: 0.009580542287160347  samples/s: 2790.8355943372208  loss: 0.0009 (0.0009)  acc1: 100.0000 (100.0000)  time: 0.0124  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [14] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0007 (0.0007)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0053  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 14: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [15]  [ 0/13]  eta: 0:00:00  lr: 0.009514632691433107  samples/s: 2668.1563884100588  loss: 0.0379 (0.0379)  acc1: 100.0000 (100.0000)  time: 0.0130  data: 0.0010
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [15] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0003 (0.0003)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0053  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 15: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [16]  [ 0/13]  eta: 0:00:00  lr: 0.009444177243274617  samples/s: 2613.589033537277  loss: 0.3068 (0.3068)  acc1: 87.5000 (87.5000)  time: 0.0132  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [16] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0004 (0.0004)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0052  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 16: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [17]  [ 0/13]  eta: 0:00:00  lr: 0.009369246885348926  samples/s: 2675.2050322266705  loss: 0.0030 (0.0030)  acc1: 100.0000 (100.0000)  time: 0.0129  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [17] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0005 (0.0005)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0053  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 17: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [18]  [ 0/13]  eta: 0:00:00  lr: 0.009289917066174885  samples/s: 2587.552259003603  loss: 0.0006 (0.0006)  acc1: 100.0000 (100.0000)  time: 0.0133  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [18] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0005 (0.0005)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0051  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 18: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [19]  [ 0/13]  eta: 0:00:00  lr: 0.009206267664155906  samples/s: 2670.360670510443  loss: 0.0009 (0.0009)  acc1: 100.0000 (100.0000)  time: 0.0129  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [19] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0006 (0.0006)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0053  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 19: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [20]  [ 0/13]  eta: 0:00:00  lr: 0.009118382907149164  samples/s: 2690.8167508807946  loss: 0.0038 (0.0038)  acc1: 100.0000 (100.0000)  time: 0.0128  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [20] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0007 (0.0007)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0055  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 20: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [21]  [ 0/13]  eta: 0:00:00  lr: 0.009026351287655294  samples/s: 2700.7410159958913  loss: 0.0004 (0.0004)  acc1: 100.0000 (100.0000)  time: 0.0128  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [21] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0006 (0.0006)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0055  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 21: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [22]  [ 0/13]  eta: 0:00:00  lr: 0.008930265473713938  samples/s: 2791.6390479097777  loss: 0.0005 (0.0005)  acc1: 100.0000 (100.0000)  time: 0.0124  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [22] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0005 (0.0005)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0055  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 22: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [23]  [ 0/13]  eta: 0:00:00  lr: 0.00883022221559489  samples/s: 2557.483438570667  loss: 0.0004 (0.0004)  acc1: 100.0000 (100.0000)  time: 0.0134  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [23] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0004 (0.0004)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0054  data: 0.0010
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 23: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [24]  [ 0/13]  eta: 0:00:00  lr: 0.008726322248378772  samples/s: 2851.058897166383  loss: 0.0003 (0.0003)  acc1: 100.0000 (100.0000)  time: 0.0121  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [24] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0004 (0.0004)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0051  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 24: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [25]  [ 0/13]  eta: 0:00:00  lr: 0.008618670190525349  samples/s: 2791.249436897085  loss: 0.0026 (0.0026)  acc1: 100.0000 (100.0000)  time: 0.0130  data: 0.0015
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [25] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0004 (0.0004)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0052  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 25: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [26]  [ 0/13]  eta: 0:00:00  lr: 0.008507374438531605  samples/s: 2730.2356501834106  loss: 0.0004 (0.0004)  acc1: 100.0000 (100.0000)  time: 0.0127  data: 0.0010
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [26] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0051  data: 0.0013
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 26: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [27]  [ 0/13]  eta: 0:00:00  lr: 0.00839254705778566  samples/s: 2667.088948719561  loss: 0.0004 (0.0004)  acc1: 100.0000 (100.0000)  time: 0.0131  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [27] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0051  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 27: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [28]  [ 0/13]  eta: 0:00:00  lr: 0.008274303669726426  samples/s: 2459.211677572546  loss: 0.0004 (0.0004)  acc1: 100.0000 (100.0000)  time: 0.0139  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [28] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0047  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 28: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [29]  [ 0/13]  eta: 0:00:00  lr: 0.008152763335422612  samples/s: 2860.897782267462  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  time: 0.0122  data: 0.0010
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [29] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0003 (0.0003)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0046  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 29: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [30]  [ 0/13]  eta: 0:00:00  lr: 0.008028048435688332  samples/s: 2712.829989272999  loss: 0.0004 (0.0004)  acc1: 100.0000 (100.0000)  time: 0.0127  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [30] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0003 (0.0003)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0050  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 30: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [31]  [ 0/13]  eta: 0:00:00  lr: 0.00790028454785599  samples/s: 2836.6530933481913  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  time: 0.0122  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [31] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0003 (0.0003)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0044  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 31: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [32]  [ 0/13]  eta: 0:00:00  lr: 0.0077696003193305505  samples/s: 2675.1826674872063  loss: 0.0110 (0.0110)  acc1: 100.0000 (100.0000)  time: 0.0130  data: 0.0010
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [32] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0003 (0.0003)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0053  data: 0.0010
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 32: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [33]  [ 0/13]  eta: 0:00:00  lr: 0.007636127338052511  samples/s: 2740.5003057688045  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  time: 0.0126  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [33] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0049  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 33: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [34]  [ 0/13]  eta: 0:00:00  lr: 0.007499999999999999  samples/s: 3024.6604347051575  loss: 0.0003 (0.0003)  acc1: 100.0000 (100.0000)  time: 0.0119  data: 0.0013
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [34] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0044  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 34: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [35]  [ 0/13]  eta: 0:00:00  lr: 0.007361355373863413  samples/s: 2768.046374555426  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  time: 0.0125  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [35] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0054  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 35: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [36]  [ 0/13]  eta: 0:00:00  lr: 0.00722033306302887  samples/s: 2741.8152562523314  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  time: 0.0126  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [36] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0050  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 36: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [37]  [ 0/13]  eta: 0:00:00  lr: 0.007077075065009432  samples/s: 2939.096407063076  loss: 0.0037 (0.0037)  acc1: 100.0000 (100.0000)  time: 0.0117  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [37] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0003 (0.0003)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0050  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 37: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [38]  [ 0/13]  eta: 0:00:00  lr: 0.006931725628465642  samples/s: 3046.313482052369  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  time: 0.0114  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [38] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0046  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 38: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [39]  [ 0/13]  eta: 0:00:00  lr: 0.006784431107959359  samples/s: 2847.8365352588894  loss: 0.0005 (0.0005)  acc1: 100.0000 (100.0000)  time: 0.0122  data: 0.0010
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [39] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0003 (0.0003)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0053  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 39: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [40]  [ 0/13]  eta: 0:00:00  lr: 0.006635339816587109  samples/s: 2845.4561598826454  loss: 0.0003 (0.0003)  acc1: 100.0000 (100.0000)  time: 0.0121  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [40] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0003 (0.0003)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0052  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 40: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [41]  [ 0/13]  eta: 0:00:00  lr: 0.0064846018766413745  samples/s: 2759.477079167443  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  time: 0.0126  data: 0.0010
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [41] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0050  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 41: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [42]  [ 0/13]  eta: 0:00:00  lr: 0.006332369068450175  samples/s: 2605.990528837937  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  time: 0.0133  data: 0.0010
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [42] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0046  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 42: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [43]  [ 0/13]  eta: 0:00:00  lr: 0.006178794677547136  samples/s: 2900.91560100766  loss: 0.0003 (0.0003)  acc1: 100.0000 (100.0000)  time: 0.0120  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [43] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0003 (0.0003)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0053  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 43: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [44]  [ 0/13]  eta: 0:00:00  lr: 0.006024033340325953  samples/s: 2567.6619112669796  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  time: 0.0133  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [44] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0008 (0.0008)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0054  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 44: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [45]  [ 0/13]  eta: 0:00:00  lr: 0.005868240888334652  samples/s: 2896.6353744730873  loss: 0.0003 (0.0003)  acc1: 100.0000 (100.0000)  time: 0.0119  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [45] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0007 (0.0007)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0054  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 45: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [46]  [ 0/13]  eta: 0:00:00  lr: 0.005711574191366424  samples/s: 2872.5829867542225  loss: 0.0051 (0.0051)  acc1: 100.0000 (100.0000)  time: 0.0120  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [46] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0003 (0.0003)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0051  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 46: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [47]  [ 0/13]  eta: 0:00:00  lr: 0.005554190999505055  samples/s: 2804.041326199846  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  time: 0.0123  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [47] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0008 (0.0008)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0051  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 47: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [48]  [ 0/13]  eta: 0:00:00  lr: 0.005396249784283941  samples/s: 2752.996026162996  loss: 0.0007 (0.0007)  acc1: 100.0000 (100.0000)  time: 0.0125  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [48] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0003 (0.0003)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0047  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 48: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [49]  [ 0/13]  eta: 0:00:00  lr: 0.005237909579118712  samples/s: 2880.2880232833995  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  time: 0.0119  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [49] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0003 (0.0003)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0056  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 49: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [50]  [ 0/13]  eta: 0:00:00  lr: 0.005079329819174041  samples/s: 2489.2844124365624  loss: 0.0003 (0.0003)  acc1: 100.0000 (100.0000)  time: 0.0138  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [50] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0001 (0.0001)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0051  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 50: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [51]  [ 0/13]  eta: 0:00:00  lr: 0.0049206701808259595  samples/s: 2970.747419706869  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  time: 0.0117  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [51] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0001 (0.0001)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0048  data: 0.0011
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 51: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [52]  [ 0/13]  eta: 0:00:00  lr: 0.004762090420881288  samples/s: 2920.347514693681  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  time: 0.0118  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [52] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0048  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 52: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [53]  [ 0/13]  eta: 0:00:00  lr: 0.004603750215716056  samples/s: 2763.31355991903  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  time: 0.0124  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [53] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0001 (0.0001)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0053  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 53: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [54]  [ 0/13]  eta: 0:00:00  lr: 0.004445809000494945  samples/s: 2780.891792838191  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  time: 0.0124  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [54] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0001 (0.0001)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0044  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 54: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [55]  [ 0/13]  eta: 0:00:00  lr: 0.004288425808633574  samples/s: 2869.1317287557863  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  time: 0.0120  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [55] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0001 (0.0001)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0052  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 55: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [56]  [ 0/13]  eta: 0:00:00  lr: 0.0041317591116653484  samples/s: 3085.1699761852087  loss: 0.0003 (0.0003)  acc1: 100.0000 (100.0000)  time: 0.0113  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [56] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0001 (0.0001)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0049  data: 0.0010
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 56: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [57]  [ 0/13]  eta: 0:00:00  lr: 0.003975966659674047  samples/s: 2915.133185249492  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  time: 0.0118  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [57] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0001 (0.0001)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0048  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 57: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [58]  [ 0/13]  eta: 0:00:00  lr: 0.003821205322452865  samples/s: 2869.620585821823  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  time: 0.0122  data: 0.0011
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [58] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0001 (0.0001)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0053  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 58: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [59]  [ 0/13]  eta: 0:00:00  lr: 0.003667630931549824  samples/s: 2916.780600587292  loss: 0.0009 (0.0009)  acc1: 100.0000 (100.0000)  time: 0.0119  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [59] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0001 (0.0001)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0053  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 59: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [60]  [ 0/13]  eta: 0:00:00  lr: 0.0035153981233586257  samples/s: 2929.678561455056  loss: 0.0009 (0.0009)  acc1: 100.0000 (100.0000)  time: 0.0119  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [60] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0001 (0.0001)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0055  data: 0.0010
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 60: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [61]  [ 0/13]  eta: 0:00:00  lr: 0.0033646601834128927  samples/s: 2665.023225852326  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  time: 0.0128  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [61] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0001 (0.0001)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0048  data: 0.0010
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 61: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [62]  [ 0/13]  eta: 0:00:00  lr: 0.003215568892040641  samples/s: 2869.5691043602415  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  time: 0.0120  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [62] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0001 (0.0001)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0048  data: 0.0012
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 62: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [63]  [ 0/13]  eta: 0:00:00  lr: 0.0030682743715343573  samples/s: 2456.417773572588  loss: 0.0004 (0.0004)  acc1: 100.0000 (100.0000)  time: 0.0139  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [63] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0001 (0.0001)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0045  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 63: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [64]  [ 0/13]  eta: 0:00:00  lr: 0.002922924934990567  samples/s: 2753.422413463841  loss: 0.0001 (0.0001)  acc1: 100.0000 (100.0000)  time: 0.0124  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [64] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0001 (0.0001)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0049  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 64: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [65]  [ 0/13]  eta: 0:00:00  lr: 0.002779666936971129  samples/s: 2810.246868531197  loss: 0.0005 (0.0005)  acc1: 100.0000 (100.0000)  time: 0.0123  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [65] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0001 (0.0001)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0048  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 65: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [66]  [ 0/13]  eta: 0:00:00  lr: 0.002638644626136587  samples/s: 3032.1981616154844  loss: 0.0003 (0.0003)  acc1: 100.0000 (100.0000)  time: 0.0115  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [66] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0001 (0.0001)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0058  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 66: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [67]  [ 0/13]  eta: 0:00:00  lr: 0.002500000000000001  samples/s: 2643.3173676312786  loss: 0.0001 (0.0001)  acc1: 100.0000 (100.0000)  time: 0.0129  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [67] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0001 (0.0001)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0047  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 67: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [68]  [ 0/13]  eta: 0:00:00  lr: 0.002363872661947487  samples/s: 2484.009188319463  loss: 0.0001 (0.0001)  acc1: 100.0000 (100.0000)  time: 0.0137  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [68] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0001 (0.0001)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0048  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 68: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [69]  [ 0/13]  eta: 0:00:00  lr: 0.0022303996806694484  samples/s: 2915.212856797467  loss: 0.0041 (0.0041)  acc1: 100.0000 (100.0000)  time: 0.0118  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [69] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0001 (0.0001)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0044  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 69: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [70]  [ 0/13]  eta: 0:00:00  lr: 0.0020997154521440096  samples/s: 2703.2278288134307  loss: 0.0001 (0.0001)  acc1: 100.0000 (100.0000)  time: 0.0126  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [70] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0001 (0.0001)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0041  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 70: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [71]  [ 0/13]  eta: 0:00:00  lr: 0.0019719515643116673  samples/s: 2728.4664281377786  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  time: 0.0128  data: 0.0010
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [71] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0001 (0.0001)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0042  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 71: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [72]  [ 0/13]  eta: 0:00:00  lr: 0.0018472366645773872  samples/s: 2937.7203297699543  loss: 0.0004 (0.0004)  acc1: 100.0000 (100.0000)  time: 0.0118  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [72] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0001 (0.0001)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0059  data: 0.0011
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 72: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [73]  [ 0/13]  eta: 0:00:00  lr: 0.0017256963302735749  samples/s: 2740.3360392962077  loss: 0.0009 (0.0009)  acc1: 100.0000 (100.0000)  time: 0.0126  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [73] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0048  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 73: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [74]  [ 0/13]  eta: 0:00:00  lr: 0.0016074529422143394  samples/s: 2810.197495360718  loss: 0.0006 (0.0006)  acc1: 100.0000 (100.0000)  time: 0.0123  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [74] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0001 (0.0001)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0055  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 74: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [75]  [ 0/13]  eta: 0:00:00  lr: 0.0014926255614683929  samples/s: 2624.9948766610437  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  time: 0.0131  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [75] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0001 (0.0001)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0048  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 75: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [76]  [ 0/13]  eta: 0:00:00  lr: 0.0013813298094746487  samples/s: 2641.1792873065297  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  time: 0.0130  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [76] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0001 (0.0001)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0052  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 76: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [77]  [ 0/13]  eta: 0:00:00  lr: 0.0012736777516212264  samples/s: 2474.65413293299  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  time: 0.0138  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [77] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0001 (0.0001)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0045  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 77: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [78]  [ 0/13]  eta: 0:00:00  lr: 0.0011697777844051102  samples/s: 2819.8056163153055  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  time: 0.0123  data: 0.0010
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [78] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0050  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 78: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [79]  [ 0/13]  eta: 0:00:00  lr: 0.0010697345262860633  samples/s: 2645.1308980869485  loss: 0.0003 (0.0003)  acc1: 100.0000 (100.0000)  time: 0.0130  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [79] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0053  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 79: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [80]  [ 0/13]  eta: 0:00:00  lr: 0.0009736487123447065  samples/s: 3194.377904884105  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  time: 0.0108  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [80] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0001 (0.0001)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0053  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 80: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [81]  [ 0/13]  eta: 0:00:00  lr: 0.0008816170928508362  samples/s: 2701.3793836197997  loss: 0.0005 (0.0005)  acc1: 100.0000 (100.0000)  time: 0.0127  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [81] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0001 (0.0001)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0043  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 81: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [82]  [ 0/13]  eta: 0:00:00  lr: 0.0007937323358440942  samples/s: 2823.7370471415074  loss: 0.0001 (0.0001)  acc1: 100.0000 (100.0000)  time: 0.0128  data: 0.0014
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [82] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0001 (0.0001)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0049  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 82: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [83]  [ 0/13]  eta: 0:00:00  lr: 0.0007100829338251156  samples/s: 3016.335344162061  loss: 0.0006 (0.0006)  acc1: 100.0000 (100.0000)  time: 0.0116  data: 0.0010
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [83] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0001 (0.0001)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0043  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 83: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [84]  [ 0/13]  eta: 0:00:00  lr: 0.000630753114651075  samples/s: 2804.1887597193827  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  time: 0.0122  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [84] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0052  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 84: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [85]  [ 0/13]  eta: 0:00:00  lr: 0.000555822756725383  samples/s: 2804.9753337389157  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  time: 0.0123  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [85] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0001 (0.0001)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0047  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 85: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [86]  [ 0/13]  eta: 0:00:00  lr: 0.0004853673085668945  samples/s: 2828.054295599029  loss: 0.0030 (0.0030)  acc1: 100.0000 (100.0000)  time: 0.0122  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [86] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0056  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 86: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [87]  [ 0/13]  eta: 0:00:00  lr: 0.0004194577128396524  samples/s: 2810.9627517346476  loss: 0.0003 (0.0003)  acc1: 100.0000 (100.0000)  time: 0.0122  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [87] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0047  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 87: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [88]  [ 0/13]  eta: 0:00:00  lr: 0.00035816033491963754  samples/s: 2851.4145677252995  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  time: 0.0123  data: 0.0010
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [88] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0050  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 88: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [89]  [ 0/13]  eta: 0:00:00  lr: 0.0003015368960704588  samples/s: 2982.209246653849  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  time: 0.0115  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [89] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0057  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 89: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [90]  [ 0/13]  eta: 0:00:00  lr: 0.00024964441129527267  samples/s: 3021.119503370245  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  time: 0.0114  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [90] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0052  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 90: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [91]  [ 0/13]  eta: 0:00:00  lr: 0.00020253513192751305  samples/s: 2805.63933456277  loss: 0.0001 (0.0001)  acc1: 100.0000 (100.0000)  time: 0.0122  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [91] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0053  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 91: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [92]  [ 0/13]  eta: 0:00:00  lr: 0.00016025649301821868  samples/s: 2764.3400092900956  loss: 0.0022 (0.0022)  acc1: 100.0000 (100.0000)  time: 0.0124  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [92] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0045  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 92: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [93]  [ 0/13]  eta: 0:00:00  lr: 0.0001228510655729647  samples/s: 2984.43431549942  loss: 0.0003 (0.0003)  acc1: 100.0000 (100.0000)  time: 0.0116  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [93] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0003 (0.0003)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0052  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 93: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [94]  [ 0/13]  eta: 0:00:00  lr: 9.035651368646697e-05  samples/s: 2978.1293686583103  loss: 0.0010 (0.0010)  acc1: 100.0000 (100.0000)  time: 0.0116  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [94] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0051  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 94: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [95]  [ 0/13]  eta: 0:00:00  lr: 6.280555661802853e-05  samples/s: 2835.2205201555307  loss: 0.0008 (0.0008)  acc1: 100.0000 (100.0000)  time: 0.0121  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [95] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0050  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 95: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [96]  [ 0/13]  eta: 0:00:00  lr: 4.022593584602328e-05  samples/s: 2715.108734512438  loss: 0.0003 (0.0003)  acc1: 100.0000 (100.0000)  time: 0.0127  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [96] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0051  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 96: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [97]  [ 0/13]  eta: 0:00:00  lr: 2.2640387134577044e-05  samples/s: 3059.1856936572467  loss: 0.0003 (0.0003)  acc1: 100.0000 (100.0000)  time: 0.0113  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [97] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0052  data: 0.0010
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 97: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [98]  [ 0/13]  eta: 0:00:00  lr: 1.0066617640578362e-05  samples/s: 2715.2469641415164  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  time: 0.0126  data: 0.0009
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [98] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0050  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 98: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [99]  [ 0/13]  eta: 0:00:00  lr: 2.5172880840745855e-06  samples/s: 2755.8885453559965  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  time: 0.0125  data: 0.0008
+   INFO: root.utils.MetricLogger.FloatTrain: Epoch: [99] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.FloatTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0049  data: 0.0007
+   INFO: root.utils.MetricLogger.FloatTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.FloatTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.FloatTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 99: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.main.FloatTrain.BestEpoch: 
+   INFO: root.main.FloatTrain.BestEpoch: Printing statistics of best epoch:
+   INFO: root.main.FloatTrain.BestEpoch: Best Epoch: 99
+   INFO: root.main.FloatTrain.BestEpoch: Acc@1 100.000
+   INFO: root.main.FloatTrain.BestEpoch: F1-Score 1.000
+   INFO: root.main.FloatTrain.BestEpoch: AUC ROC Score 1.000
+   INFO: root.main.FloatTrain.BestEpoch: 
+   INFO: root.main.FloatTrain.BestEpoch: Confusion Matrix:
+ +-----------------------+------------------------+-------------------------+
+|                       |   Predicted as: loaded |   Predicted as: no_load |
++=======================+========================+=========================+
+| Ground Truth: loaded  |                    108 |                       0 |
++-----------------------+------------------------+-------------------------+
+| Ground Truth: no_load |                      0 |                      28 |
++-----------------------+------------------------+-------------------------+
+   INFO: root.main.FloatTrain.BestEpoch: Generated file-level classification summary in: C:\ece3906\3906test by TI\runs\motor_load_ti_v1\run\formal_raw128_v3\training\base\file_level_classification_summary.log
+   INFO: root.main.FloatTrain.BestEpoch: Exporting model after training.
+   INFO: root.export_model   : Exporting ONNX model from: C:\ece3906\3906test by TI\runs\motor_load_ti_v1\run\formal_raw128_v3\training\base\model.onnx
+   INFO: root.main           : Training time 0:00:18
+   INFO: root.utils.CDR      : Creating directory: C:\ece3906\3906test by TI\runs\motor_load_ti_v1\run\formal_raw128_v3\training\base\golden_vectors
+   INFO: root.generate_golden_vectors: Creating Golden data for reference at C:\ece3906\3906test by TI\runs\motor_load_ti_v1\run\formal_raw128_v3\training\base\golden_vectors
+   INFO: root.generate_user_input_config: Creating user_input_config.h at: C:\ece3906\3906test by TI\runs\motor_load_ti_v1\run\formal_raw128_v3\training\base\golden_vectors\user_input_config.h
+   INFO: root.generate_test_vector: Creating test_vector.c at: C:\ece3906\3906test by TI\runs\motor_load_ti_v1\run\formal_raw128_v3\training\base\golden_vectors\test_vector.c
+   INFO: root.generate_model_aux: Creating model_aux.h at: C:\ece3906\3906test by TI\runs\motor_load_ti_v1\run\formal_raw128_v3\training\base\model_aux.h
+   INFO: root.main           : TinyVerse Toolchain Version: 01_04_00
+   INFO: root.main           : Script: ..\.conda-ti310\lib\site-packages\tinyml_tinyverse\references\timeseries_classification\train.py
+Not using distributed mode
+   INFO: root.main           : Loading data:
+   INFO: root.main           : Creating model
+   INFO: root.main           : loading pretrained checkpoint for training: C:\ece3906\3906test by TI\runs\motor_load_ti_v1\run\formal_raw128_v3\training\base\checkpoint.pth
+   INFO: root.main           : Start training
+   INFO: root.main.TinyMLQConfigType: Quantization Bitwidths: Weight-8 Activation-8
+   INFO: root.utils.quantization_wrapped_model: Proceeding with QAT quantization
+   INFO: root.utils.MetricLogger.QuantTrain: Epoch: [0]  [ 0/13]  eta: 0:00:00  lr: 0.0001  samples/s: 1219.7539148328387  loss: 0.0003 (0.0003)  acc1: 100.0000 (100.0000)  time: 0.0271  data: 0.0009
+   INFO: root.utils.MetricLogger.QuantTrain: Epoch: [0] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.QuantTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0093  data: 0.0008
+   INFO: root.utils.MetricLogger.QuantTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.QuantTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.QuantTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.QuantTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.QuantTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 0: 100.00 (Val accuracy) >= 0.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.QuantTrain: Epoch: [1]  [ 0/13]  eta: 0:00:00  lr: 9.938441702975689e-05  samples/s: 1401.3637014442968  loss: 0.0001 (0.0001)  acc1: 100.0000 (100.0000)  time: 0.0237  data: 0.0009
+   INFO: root.utils.MetricLogger.QuantTrain: Epoch: [1] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.QuantTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0082  data: 0.0007
+   INFO: root.utils.MetricLogger.QuantTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.QuantTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.QuantTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.QuantTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.QuantTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 1: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.QuantTrain: Epoch: [2]  [ 0/13]  eta: 0:00:00  lr: 9.755282581475769e-05  samples/s: 1397.7827677147056  loss: 0.0003 (0.0003)  acc1: 100.0000 (100.0000)  time: 0.0238  data: 0.0009
+   INFO: root.utils.MetricLogger.QuantTrain: Epoch: [2] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.QuantTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0088  data: 0.0007
+   INFO: root.utils.MetricLogger.QuantTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.QuantTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.QuantTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.QuantTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.QuantTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 2: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.QuantTrain: Epoch: [3]  [ 0/13]  eta: 0:00:00  lr: 9.45503262094184e-05  samples/s: 1324.5965145508164  loss: 0.0005 (0.0005)  acc1: 100.0000 (100.0000)  time: 0.0251  data: 0.0010
+   INFO: root.utils.MetricLogger.QuantTrain: Epoch: [3] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.QuantTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0003 (0.0003)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0089  data: 0.0009
+   INFO: root.utils.MetricLogger.QuantTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.QuantTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.QuantTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.QuantTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.QuantTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 3: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.QuantTrain: Epoch: [4]  [ 0/13]  eta: 0:00:00  lr: 9.045084971874738e-05  samples/s: 1357.7559684512073  loss: 0.0009 (0.0009)  acc1: 100.0000 (100.0000)  time: 0.0244  data: 0.0008
+   INFO: root.utils.MetricLogger.QuantTrain: Epoch: [4] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.QuantTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0084  data: 0.0007
+   INFO: root.utils.MetricLogger.QuantTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.QuantTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.QuantTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.QuantTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.QuantTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 4: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.QuantTrain: Epoch: [5]  [ 0/13]  eta: 0:00:00  lr: 8.535533905932738e-05  samples/s: 1379.9943957583164  loss: 0.0003 (0.0003)  acc1: 100.0000 (100.0000)  time: 0.0242  data: 0.0010
+   INFO: root.utils.MetricLogger.QuantTrain: Epoch: [5] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.QuantTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0095  data: 0.0007
+   INFO: root.utils.MetricLogger.QuantTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.QuantTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.QuantTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.QuantTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.QuantTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 5: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.QuantTrain: Epoch: [6]  [ 0/13]  eta: 0:00:00  lr: 7.938926261462366e-05  samples/s: 1478.1692875081592  loss: 0.0003 (0.0003)  acc1: 100.0000 (100.0000)  time: 0.0226  data: 0.0009
+   INFO: root.utils.MetricLogger.QuantTrain: Epoch: [6] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.QuantTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0095  data: 0.0012
+   INFO: root.utils.MetricLogger.QuantTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.QuantTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.QuantTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.QuantTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.QuantTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 6: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.QuantTrain: Epoch: [7]  [ 0/13]  eta: 0:00:00  lr: 7.269952498697734e-05  samples/s: 1391.824770519574  loss: 0.0001 (0.0001)  acc1: 100.0000 (100.0000)  time: 0.0241  data: 0.0011
+   INFO: root.utils.MetricLogger.QuantTrain: Epoch: [7] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.QuantTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0001 (0.0001)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0096  data: 0.0007
+   INFO: root.utils.MetricLogger.QuantTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.QuantTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.QuantTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.QuantTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.QuantTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 7: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.QuantTrain: Epoch: [8]  [ 0/13]  eta: 0:00:00  lr: 6.545084971874738e-05  samples/s: 1367.9715116967207  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  time: 0.0242  data: 0.0008
+   INFO: root.utils.MetricLogger.QuantTrain: Epoch: [8] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.QuantTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0095  data: 0.0010
+   INFO: root.utils.MetricLogger.QuantTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.QuantTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.QuantTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.QuantTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.QuantTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 8: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+Freezing BN for subsequent epochs
+   INFO: root.utils.MetricLogger.QuantTrain: Epoch: [9]  [ 0/13]  eta: 0:00:00  lr: 5.782172325201156e-05  samples/s: 1449.4985641955625  loss: 0.0999 (0.0999)  acc1: 100.0000 (100.0000)  time: 0.0229  data: 0.0008
+   INFO: root.utils.MetricLogger.QuantTrain: Epoch: [9] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.QuantTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0093  data: 0.0008
+   INFO: root.utils.MetricLogger.QuantTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.QuantTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.QuantTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.QuantTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.QuantTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 9: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.QuantTrain: Epoch: [10]  [ 0/13]  eta: 0:00:00  lr: 5.000000000000001e-05  samples/s: 1428.8648573766757  loss: 0.3644 (0.3644)  acc1: 84.3750 (84.3750)  time: 0.0232  data: 0.0008
+   INFO: root.utils.MetricLogger.QuantTrain: Epoch: [10] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.QuantTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0087  data: 0.0007
+   INFO: root.utils.MetricLogger.QuantTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.QuantTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.QuantTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.QuantTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.QuantTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 10: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+Freezing ranges for subsequent epochs
+   INFO: root.utils.MetricLogger.QuantTrain: Epoch: [11]  [ 0/13]  eta: 0:00:00  lr: 4.217827674798848e-05  samples/s: 2006.6847680238538  loss: 0.0007 (0.0007)  acc1: 100.0000 (100.0000)  time: 0.0171  data: 0.0011
+   INFO: root.utils.MetricLogger.QuantTrain: Epoch: [11] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.QuantTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0096  data: 0.0011
+   INFO: root.utils.MetricLogger.QuantTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.QuantTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.QuantTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.QuantTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.QuantTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 11: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.QuantTrain: Epoch: [12]  [ 0/13]  eta: 0:00:00  lr: 3.454915028125264e-05  samples/s: 1963.1901819402926  loss: 0.0005 (0.0005)  acc1: 100.0000 (100.0000)  time: 0.0171  data: 0.0008
+   INFO: root.utils.MetricLogger.QuantTrain: Epoch: [12] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.QuantTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0093  data: 0.0007
+   INFO: root.utils.MetricLogger.QuantTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.QuantTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.QuantTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.QuantTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.QuantTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 12: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.QuantTrain: Epoch: [13]  [ 0/13]  eta: 0:00:00  lr: 2.730047501302267e-05  samples/s: 2107.7314217200665  loss: 0.0004 (0.0004)  acc1: 100.0000 (100.0000)  time: 0.0160  data: 0.0008
+   INFO: root.utils.MetricLogger.QuantTrain: Epoch: [13] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.QuantTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0003 (0.0003)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0086  data: 0.0007
+   INFO: root.utils.MetricLogger.QuantTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.QuantTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.QuantTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.QuantTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.QuantTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 13: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.QuantTrain: Epoch: [14]  [ 0/13]  eta: 0:00:00  lr: 2.0610737385376356e-05  samples/s: 2144.2260075104414  loss: 0.0370 (0.0370)  acc1: 100.0000 (100.0000)  time: 0.0164  data: 0.0014
+   INFO: root.utils.MetricLogger.QuantTrain: Epoch: [14] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.QuantTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0090  data: 0.0007
+   INFO: root.utils.MetricLogger.QuantTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.QuantTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.QuantTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.QuantTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.QuantTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 14: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.QuantTrain: Epoch: [15]  [ 0/13]  eta: 0:00:00  lr: 1.464466094067263e-05  samples/s: 1978.863263794312  loss: 0.0022 (0.0022)  acc1: 100.0000 (100.0000)  time: 0.0172  data: 0.0010
+   INFO: root.utils.MetricLogger.QuantTrain: Epoch: [15] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.QuantTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0092  data: 0.0007
+   INFO: root.utils.MetricLogger.QuantTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.QuantTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.QuantTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.QuantTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.QuantTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 15: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.QuantTrain: Epoch: [16]  [ 0/13]  eta: 0:00:00  lr: 9.549150281252635e-06  samples/s: 1970.892383344212  loss: 0.0001 (0.0001)  acc1: 100.0000 (100.0000)  time: 0.0171  data: 0.0009
+   INFO: root.utils.MetricLogger.QuantTrain: Epoch: [16] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.QuantTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0097  data: 0.0011
+   INFO: root.utils.MetricLogger.QuantTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.QuantTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.QuantTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.QuantTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.QuantTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 16: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.QuantTrain: Epoch: [17]  [ 0/13]  eta: 0:00:00  lr: 5.4496737905816115e-06  samples/s: 1912.5487118152641  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  time: 0.0176  data: 0.0008
+   INFO: root.utils.MetricLogger.QuantTrain: Epoch: [17] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.QuantTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0101  data: 0.0011
+   INFO: root.utils.MetricLogger.QuantTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.QuantTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.QuantTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.QuantTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.QuantTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 17: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.QuantTrain: Epoch: [18]  [ 0/13]  eta: 0:00:00  lr: 2.4471741852423237e-06  samples/s: 2020.635737465271  loss: 0.0005 (0.0005)  acc1: 100.0000 (100.0000)  time: 0.0167  data: 0.0008
+   INFO: root.utils.MetricLogger.QuantTrain: Epoch: [18] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.QuantTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0096  data: 0.0008
+   INFO: root.utils.MetricLogger.QuantTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.QuantTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.QuantTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.QuantTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.QuantTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 18: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.utils.MetricLogger.QuantTrain: Epoch: [19]  [ 0/13]  eta: 0:00:00  lr: 6.155829702431171e-07  samples/s: 1987.602329662944  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  time: 0.0169  data: 0.0008
+   INFO: root.utils.MetricLogger.QuantTrain: Epoch: [19] Total time: 0:00:00
+   INFO: root.utils.MetricLogger.QuantTrain: Test:   [0/5]  eta: 0:00:00  loss: 0.0002 (0.0002)  acc1: 100.0000 (100.0000)  f1: 1.0000 (1.0000)  time: 0.0087  data: 0.0007
+   INFO: root.utils.MetricLogger.QuantTrain: Test:  Total time: 0:00:00
+   INFO: root.train_utils.evaluate.QuantTrain: Test:  Acc@1 100.000
+   INFO: root.train_utils.evaluate.QuantTrain: Test:  F1-Score 1.000
+   INFO: root.train_utils.evaluate.QuantTrain: AU-ROC Score: 1.000
+   INFO: root.train_utils.evaluate.QuantTrain: Confusion Matrix:
+ +-----------------+-------------------+-------------------+
+|                 |   Predicted as: 0 |   Predicted as: 1 |
++=================+===================+===================+
+| Ground Truth: 0 |               108 |                 0 |
++-----------------+-------------------+-------------------+
+| Ground Truth: 1 |                 0 |                28 |
++-----------------+-------------------+-------------------+
+   INFO: root.main           : Epoch 19: 100.00 (Val accuracy) >= 100.00 (So far best accuracy). Hence updating checkpoint.pth
+   INFO: root.main.QuantTrain.BestEpoch: 
+   INFO: root.main.QuantTrain.BestEpoch: Printing statistics of best epoch:
+   INFO: root.main.QuantTrain.BestEpoch: Best Epoch: 19
+   INFO: root.main.QuantTrain.BestEpoch: Acc@1 100.000
+   INFO: root.main.QuantTrain.BestEpoch: F1-Score 1.000
+   INFO: root.main.QuantTrain.BestEpoch: AUC ROC Score 1.000
+   INFO: root.main.QuantTrain.BestEpoch: 
+   INFO: root.main.QuantTrain.BestEpoch: Confusion Matrix:
+ +-----------------------+------------------------+-------------------------+
+|                       |   Predicted as: loaded |   Predicted as: no_load |
++=======================+========================+=========================+
+| Ground Truth: loaded  |                    108 |                       0 |
++-----------------------+------------------------+-------------------------+
+| Ground Truth: no_load |                      0 |                      28 |
++-----------------------+------------------------+-------------------------+
+   INFO: root.main.QuantTrain.BestEpoch: Generated file-level classification summary in: C:\ece3906\3906test by TI\runs\motor_load_ti_v1\run\formal_raw128_v3\training\base\file_level_classification_summary.log
+   INFO: root.main.QuantTrain.BestEpoch: Exporting model after training.
+   INFO: root.export_model   : Exporting ONNX model from: C:\ece3906\3906test by TI\runs\motor_load_ti_v1\run\formal_raw128_v3\training\quantization\model.onnx
+   INFO: root.export_model   : Quantization Convert Diff: {'snr_db': -23.493179321289062, 'psnr_db': -20.11346435546875, 'absmu_by_sigma': 0.06469112634658813, 'mean': 70.34765625, 'min': 50.625, 'max': 107.875}
+   INFO: root.main           : Training time 0:00:07
+   INFO: root.utils.CDR      : Creating directory: C:\ece3906\3906test by TI\runs\motor_load_ti_v1\run\formal_raw128_v3\training\quantization\golden_vectors
+   INFO: root.generate_golden_vectors: Creating Golden data for reference at C:\ece3906\3906test by TI\runs\motor_load_ti_v1\run\formal_raw128_v3\training\quantization\golden_vectors
+   INFO: root.generate_user_input_config: Creating user_input_config.h at: C:\ece3906\3906test by TI\runs\motor_load_ti_v1\run\formal_raw128_v3\training\quantization\golden_vectors\user_input_config.h
+   INFO: root.generate_test_vector: Creating test_vector.c at: C:\ece3906\3906test by TI\runs\motor_load_ti_v1\run\formal_raw128_v3\training\quantization\golden_vectors\test_vector.c
+   INFO: root.generate_model_aux: Creating model_aux.h at: C:\ece3906\3906test by TI\runs\motor_load_ti_v1\run\formal_raw128_v3\training\quantization\model_aux.h
+   INFO: root                : TinyVerse Toolchain Version: 01_04_00
+   INFO: root                : Script: ..\.conda-ti310\lib\site-packages\tinyml_tinyverse\references\timeseries_classification\test_onnx.py
+Not using distributed mode
+   INFO: root.load_data      : Loading data
+  0%|          | 0/79 [00:00<?, ?it/s] 18%|█▊        | 14/79 [00:00<00:00, 120.78it/s] 34%|███▍      | 27/79 [00:00<00:00, 117.14it/s] 52%|█████▏    | 41/79 [00:00<00:00, 126.13it/s] 75%|███████▍  | 59/79 [00:00<00:00, 145.96it/s] 97%|█████████▋| 77/79 [00:00<00:00, 157.37it/s]100%|██████████| 79/79 [00:00<00:00, 147.74it/s]
+   INFO: root.load_data      : Loading Test/Evaluation data
+   INFO: root.load_data      : Test Data: target count: 158 : Split Up: loaded(0): 130 ;	no_load(1): 28 
+   INFO: root.load_data      : Took 0.55 seconds
+   INFO: root                : Loading data:
+   INFO: root                : Loading ONNX model: C:\ece3906\3906test by TI\runs\motor_load_ti_v1\run\formal_raw128_v3\training\quantization\model.onnx
+C:\ece3906\.conda-ti310\lib\site-packages\torch\utils\data\dataloader.py:665: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+   INFO: root.utils.CDR      : Creating directory: C:\ece3906\3906test by TI\runs\motor_load_ti_v1\run\formal_raw128_v3\training\quantization\post_training_analysis
+   INFO: root                : Plotting OvR Multiclass ROC score
+   INFO: root.plot_multiclass_roc: Plot is at: C:\ece3906\3906test by TI\runs\motor_load_ti_v1\run\formal_raw128_v3\training\quantization\post_training_analysis\One_vs_Rest_MultiClass_ROC_test.png
+   INFO: root                : Plotting Class difference scores
+   INFO: root.utils.plot_pairwise_differenced_class_scores: Plot is at: C:\ece3906\3906test by TI\runs\motor_load_ti_v1\run\formal_raw128_v3\training\quantization\post_training_analysis\Histogram_Class_Score_differences_test.png
+   INFO: root.main.test_data : Test Data Evaluation Accuracy: 100.00%
+   INFO: root.main.test_data : Test Data Evaluation AUC ROC Score: 1.000
+   INFO: root.main.test_data : Confusion Matrix:
+ +-----------------------+------------------------+-------------------------+
+|                       |   Predicted as: loaded |   Predicted as: no_load |
++=======================+========================+=========================+
+| Ground Truth: loaded  |                    130 |                       0 |
++-----------------------+------------------------+-------------------------+
+| Ground Truth: no_load |                      0 |                      28 |
++-----------------------+------------------------+-------------------------+
+   INFO: root.main.test_data : Generated File-level classification summary of test data in: C:\ece3906\3906test by TI\runs\motor_load_ti_v1\run\formal_raw128_v3\training\base\file_level_classification_summary.log
+
+Trained model is at: C:\ece3906\3906test by TI\runs\motor_load_ti_v1\run\formal_raw128_v3\training\quantization
+
+   INFO: root                : TinyVerse Toolchain Version: 01_04_00
+   INFO: root                : Script: ..\.conda-ti310\lib\site-packages\tinyml_tinyverse\references\common\compilation.py
+   INFO: root                : Target: c, ti-npu type=hard skip_normalize=true output_int=true
+   INFO: root                : Compilation settings - skip_normalize: True ('false' for float models, 'true' otherwise)
+   INFO: root                : Compilation settings - output_int: True ('false' for float models, 'true/false' otherwise)
+   INFO: root                : Compilation settings - ti-npu type: hard ('soft' for float models/generic quantized models, 'soft/hard' otherwise)
+   INFO: root.gen_artifacts  : Changing directory to: C:\ece3906\3906test by TI\runs\motor_load_ti_v1\run\formal_raw128_v3\compilation
+   INFO: root.gen_artifacts  : Calling TVM to generate artifacts: 
+   INFO: ti_mcu_nnc          :  ============================================================
+   INFO: ti_mcu_nnc          :  TI NPU Offloading Report
+   INFO: ti_mcu_nnc          :  ============================================================
+   INFO: ti_mcu_nnc          :  
+   INFO: ti_mcu_nnc          :  LAYER/OPERATOR COUNT SUMMARY
+   INFO: ti_mcu_nnc          :  ============================================================
+   INFO: ti_mcu_nnc          : 
+   INFO: ti_mcu_nnc          :  Layer Patterns Offloaded
+   INFO: ti_mcu_nnc          :  ------------------------------------------------------------
+   INFO: ti_mcu_nnc          :  Layer Pattern                                    Count     
+   INFO: ti_mcu_nnc          :  ------------------------------------------------------------
+   INFO: ti_mcu_nnc          :  FCONV                                            1         
+   INFO: ti_mcu_nnc          :  GCONV                                            2         
+   INFO: ti_mcu_nnc          :  MAXPOOL                                          1         
+   INFO: ti_mcu_nnc          :  AVGPOOL                                          1         
+   INFO: ti_mcu_nnc          :  FC                                               1         
+   INFO: ti_mcu_nnc          : 
+   INFO: ti_mcu_nnc          :  Operators not Offloaded
+   INFO: ti_mcu_nnc          :  ------------------------------------------------------------
+   INFO: ti_mcu_nnc          :  Operator                                         Count     
+   INFO: ti_mcu_nnc          :  ------------------------------------------------------------
+   INFO: ti_mcu_nnc          :  reshape                                          1         
+   INFO: ti_mcu_nnc          :  nn.pad                                           1         
+   INFO: ti_mcu_nnc          : 
+   INFO: ti_mcu_nnc          :  ============================================================
+   INFO: ti_mcu_nnc          : 
+   INFO: ti_mcu_nnc          : 
+   INFO: ti_mcu_nnc          :  MODEL PARTITION - TOPOLOGICAL VIEW
+   INFO: ti_mcu_nnc          :  ============================================================
+   INFO: ti_mcu_nnc          :  Layer/Operator                                   Offloaded 
+   INFO: ti_mcu_nnc          :  ------------------------------------------------------------
+   INFO: ti_mcu_nnc          :  Input
+   INFO: ti_mcu_nnc          :  reshape                                          [ ]       
+   INFO: ti_mcu_nnc          :  nn.pad                                           [ ]       
+   INFO: ti_mcu_nnc          :  FCONV                                            [X]       
+   INFO: ti_mcu_nnc          :  GCONV                                            [X]       
+   INFO: ti_mcu_nnc          :  MAXPOOL                                          [X]       
+   INFO: ti_mcu_nnc          :  GCONV                                            [X]       
+   INFO: ti_mcu_nnc          :  AVGPOOL                                          [X]       
+   INFO: ti_mcu_nnc          :  FC                                               [X]       
+   INFO: ti_mcu_nnc          :  Output
+   INFO: ti_mcu_nnc          :  ============================================================
+   INFO: ti_mcu_nnc          : 
+   INFO: ti_mcu_nnc          :  ============================================================
+   INFO: ti_mcu_nnc          :  TI Model Library Memory Usage (mod.a)
+   INFO: ti_mcu_nnc          :  ============================================================
+   INFO: ti_mcu_nnc          :  Code:                      1122 bytes (    1.10 KB)
+   INFO: ti_mcu_nnc          :  RO Data:                   1966 bytes (    1.92 KB)
+   INFO: ti_mcu_nnc          :  RW Data:                   2208 bytes (    2.16 KB)
+   INFO: ti_mcu_nnc          :  Total:                     5296 bytes (    5.17 KB)
+   INFO: ti_mcu_nnc          :  ============================================================
+   INFO: TVMC                :  TI memory calculation completed successfully
+   INFO: root.gen_artifacts  : Changing directory back to: C:\ece3906\3906test by TI
+   INFO: root.remove_intermittent_files: Removing intermittent files from: C:\ece3906\3906test by TI\runs\motor_load_ti_v1\run\formal_raw128_v3\compilation
+Compiled model is at: C:\ece3906\3906test by TI\runs\motor_load_ti_v1\run\formal_raw128_v3\compilation

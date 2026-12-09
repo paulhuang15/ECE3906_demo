@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "model_id": "motor_load_cls1k_int8_trainonly_v1",
+  "target_device": "F28P55",
+  "stage_status": {
+    "A1": "passed",
+    "A2": "passed",
+    "A3": "passed",
+    "A4": "passed",
+    "A5": "passed",
+    "A6": "passed",
+    "A7": "passed",
+    "B1": "not_verified",
+    "B2": "not_verified",
+    "B3": "not_started",
+    "B4": "not_started",
+    "B5": "not_started"
+  },
+  "compilation": {
+    "status": "passed",
+    "target": "c, ti-npu type=hard skip_normalize=true output_int=true",
+    "library_exists": true,
+    "evidence": "deployment/evidence.json",
+    "compiler_static_memory": {
+      "code_bytes": 1122,
+      "ro_data_bytes": 1966,
+      "rw_data_bytes": 2208,
+      "total_bytes": 5296
+    },
+    "resource_semantics": "Compiler mod.a object section totals; excludes complete firmware/linker layout and is not measured on board.",
+    "cpu_operators": [
+      "reshape",
+      "nn.pad"
+    ],
+    "npu_operators": {
+      "FCONV": 1,
+      "GCONV": 2,
+      "MAXPOOL": 1,
+      "AVGPOOL": 1,
+      "FC": 1
+    },
+    "firmware_link": "not_verified"
+  },
+  "board_execution": "not_verified",
+  "hardware_measurements": {
+    "inference_ms": null,
+    "ram_bytes": null,
+    "flash_bytes": null,
+    "event_response_ms": null
+  },
+  "evidence": {
+    "run_dir": "runs\\motor_load_ti_v1\\run\\formal_raw128_v3",
+    "source_status": "logs\\formal_raw128_v3.status.json",
+    "source_status_sha256": "3295855d9034e7aa7efe1c89362d97528f4db0949b265085c79857f7b7904de2",
+    "integration_verification": "verification.json"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "scale": 0.0625,
+  "zero_point": 0,
+  "observer_zero_point": 127,
+  "evidence": "Captured final dequantizer input scale during the same TI ONNX export. TINPU from_qlinear emits signed centered codes; official from_dq_with_dq multiplies by scale without subtracting observer zero point.",
+  "weight_bits": 8,
+  "activation_bits": 8,
+  "output_semantics": "signed integer-valued logits transported as float32; logits = raw * scale",
+  "model_sha256": "1115462c207d99d5b3c108b4141a4978cf7e018db9f9a256ad7fe44aabb54918",
+  "at_export_ciphertext_sha256": "1115462c207d99d5b3c108b4141a4978cf7e018db9f9a256ad7fe44aabb54918"
+}

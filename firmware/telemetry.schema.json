@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:ti-motor-demo:telemetry:1.0",
+  "title": "TI motor demo telemetry; format validation is not board execution evidence",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["protocol_version", "message_type", "source", "execution_location", "task_id", "session_id", "run_id", "board_id", "firmware_version", "model_id", "model_sha256", "preprocessing_version", "input_sha256", "sequence", "clock_id", "time_basis", "device_time_us", "window", "quality", "raw_output", "predicted_class", "control_state", "faults"],
+  "properties": {
+    "protocol_version": {"const": "1.0"},
+    "message_type": {"const": "inference"},
+    "source": {"enum": ["board", "synthetic_format_example"]},
+    "execution_location": {"enum": ["F28P55 NPU", "synthetic"]},
+    "task_id": {"$ref": "#/$defs/nonempty"},
+    "session_id": {"$ref": "#/$defs/nonempty"},
+    "run_id": {"$ref": "#/$defs/nonempty"},
+    "board_id": {"$ref": "#/$defs/nonempty"},
+    "firmware_version": {"$ref": "#/$defs/nonempty"},
+    "model_id": {"$ref": "#/$defs/nonempty"},
+    "model_sha256": {"$ref": "#/$defs/sha256"},
+    "preprocessing_version": {"$ref": "#/$defs/nonempty"},
+    "input_sha256": {"$ref": "#/$defs/sha256"},
+    "sequence": {"$ref": "#/$defs/uint64"},
+    "clock_id": {"$ref": "#/$defs/nonempty"},
+    "time_basis": {"const": "device_monotonic_us"},
+    "device_time_us": {"$ref": "#/$defs/uint64"},
+    "window": {
+      "type": "object", "additionalProperties": false,
+      "required": ["start_sample", "end_sample", "sample_rate_hz", "input_signals"],
+      "properties": {
+        "start_sample": {"$ref": "#/$defs/uint64"},
+        "end_sample": {"$ref": "#/$defs/uint64"},
+        "sample_rate_hz": {"type": "number", "exclusiveMinimum": 0},
+        "input_signals": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/nonempty"}}
+      }
+    },
+    "quality": {
+      "type": "object", "additionalProperties": false,
+      "required": ["valid", "sample_count", "dropped_samples", "saturated", "timestamp_error", "driver_fault"],
+      "properties": {
+        "valid": {"type": "boolean"},
+        "sample_count": {"$ref": "#/$defs/uint64"},
+        "dropped_samples": {"$ref": "#/$defs/uint64"},
+        "saturated": {"type": "boolean"},
+        "timestamp_error": {"type": "boolean"},
+        "driver_fault": {"type": "boolean"}
+      }
+    },
+    "raw_output": {
+      "anyOf": [{"type": "null"}, {
+        "type": "object", "additionalProperties": false,
+        "required": ["dtype", "values", "decode_id"],
+        "properties": {
+          "dtype": {"enum": ["int8", "uint8", "int16", "uint16", "int32", "float32"]},
+          "values": {"type": "array", "minItems": 2, "items": {"type": "number"}},
+          "decode_id": {"$ref": "#/$defs/nonempty"}
+        }
+      }]
+    },
+    "predicted_class": {
+      "anyOf": [{"type": "null"}, {
+        "type": "object", "additionalProperties": false,
+        "required": ["index", "name"],
+        "properties": {"index": {"$ref": "#/$defs/uint64"}, "name": {"$ref": "#/$defs/nonempty"}}
+      }]
+    },
+    "control_state": {"enum": ["idle", "opening", "closing", "stopped", "reversing", "fault", "unknown", "not_connected"]},
+    "faults": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/nonempty"}},
+    "event_timestamps_us": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "t_contact": {"$ref": "#/$defs/nullable_time"},
+        "t_model_trigger": {"$ref": "#/$defs/nullable_time"},
+        "t_stop_command": {"$ref": "#/$defs/nullable_time"},
+        "t_reverse_command": {"$ref": "#/$defs/nullable_time"},
+        "t_mechanical_stop": {"$ref": "#/$defs/nullable_time"},
+        "t_mechanical_reverse": {"$ref": "#/$defs/nullable_time"}
+      }
+    },
+    "event_truth_source": {"$ref": "#/$defs/nonempty"},
+    "timings_us": {
+      "type": "object", "additionalProperties": false,
+      "properties": {"preprocessing": {"$ref": "#/$defs/nullable_time"}, "npu_inference": {"$ref": "#/$defs/nullable_time"}}
+    }
+  },
+  "$defs": {
+    "nonempty": {"type": "string", "minLength": 1, "maxLength": 256},
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "uint64": {"type": "integer", "minimum": 0, "maximum": 18446744073709551615},
+    "nullable_time": {"anyOf": [{"type": "null"}, {"$ref": "#/$defs/uint64"}]}
+  }
+}

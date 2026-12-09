@@ -1,0 +1,731 @@
+{
+  "common":{
+    "verbose_mode":true,
+    "download_path":"C:/ece3906/3906test by TI/.cache/downloads",
+    "projects_path":"C:\\ece3906\\3906test by TI\\runs",
+    "project_path":"C:\\ece3906\\3906test by TI\\runs\\motor_load_ti_v1",
+    "project_run_path":"C:\\ece3906\\3906test by TI\\runs\\motor_load_ti_v1\\run\\formal_raw128_v3",
+    "task_type":"generic_timeseries_classification",
+    "task_category":"timeseries_classification",
+    "target_machine":"evm",
+    "target_device":"F28P55",
+    "target_module":"timeseries",
+    "run_name":"formal_raw128_v3",
+    "generic_model":false,
+    "model_details":"NPU-Compliant Classification Model with 1k params.\n4 Conv+BatchNorm+Relu layers + Linear Layer.\nVery lean model. Fully NPU compliant with m4 channels and kH<=7."
+  },
+  "download":{
+    "download_url":"",
+    "download_path":""
+  },
+  "dataset":{
+    "enable":true,
+    "dataset_name":"motor_load_ti_v1",
+    "dataset_path":"C:\\ece3906\\3906test by TI\\runs\\motor_load_ti_v1\\dataset",
+    "extract_path":null,
+    "split_factor":[
+      0.6,
+      0.3,
+      0.1
+    ],
+    "split_names":[
+      "train",
+      "val",
+      "test"
+    ],
+    "max_num_files":10000,
+    "input_data_path":"C:\\ece3906\\3906test by TI\\data\\ti_dataset",
+    "input_annotation_path":null,
+    "data_path_splits":[
+      "C:\\ece3906\\3906test by TI\\runs\\motor_load_ti_v1\\dataset\\train",
+      "C:\\ece3906\\3906test by TI\\runs\\motor_load_ti_v1\\dataset\\val",
+      "C:\\ece3906\\3906test by TI\\runs\\motor_load_ti_v1\\dataset\\test"
+    ],
+    "data_dir":"classes",
+    "annotation_path_splits":[],
+    "annotation_dir":"annotations",
+    "annotation_prefix":"instances",
+    "annotation_format":"univ_ts_json",
+    "dataset_download":false,
+    "dataset_reload":false,
+    "split_type":"amongst_files"
+  },
+  "training":{
+    "enable":true,
+    "model_name":"CLS_1k_NPU",
+    "augment_config":null,
+    "model_config":null,
+    "model_spec":null,
+    "dataset_loader":"GenericTSDataset",
+    "model_training_id":"CNN_TS_GEN_BASE_1K_NPU",
+    "training_backend":"tinyml_tinyverse",
+    "pretrained_checkpoint_path":null,
+    "target_devices":{
+      "F280013":{
+        "model_selection_factor":2,
+        "flash":3242,
+        "inference_time_us":14463,
+        "sram":12320
+      },
+      "F280015":{
+        "model_selection_factor":2,
+        "flash":3242,
+        "inference_time_us":14463,
+        "sram":12320
+      },
+      "F28003":{
+        "model_selection_factor":2,
+        "flash":3242,
+        "inference_time_us":14463,
+        "sram":12320
+      },
+      "F28004":{
+        "model_selection_factor":2,
+        "flash":3242,
+        "inference_time_us":17356,
+        "sram":12320
+      },
+      "F2837":{
+        "model_selection_factor":2,
+        "flash":3242,
+        "inference_time_us":14463,
+        "sram":12320
+      },
+      "F28P65":{
+        "model_selection_factor":2,
+        "flash":3242,
+        "inference_time_us":8678,
+        "sram":12320
+      },
+      "F28P55":{
+        "model_selection_factor":2,
+        "flash":3467,
+        "inference_time_us":1257,
+        "sram":6250
+      },
+      "F29H85":{
+        "model_selection_factor":2,
+        "flash":"TBD",
+        "inference_time_us":"TBD",
+        "sram":"TBD"
+      },
+      "F29P58":{
+        "model_selection_factor":2,
+        "flash":"TBD",
+        "inference_time_us":"TBD",
+        "sram":"TBD"
+      },
+      "F29P32":{
+        "model_selection_factor":2,
+        "flash":"TBD",
+        "inference_time_us":"TBD",
+        "sram":"TBD"
+      },
+      "MSPM0G3507":{
+        "model_selection_factor":2,
+        "flash":"TBD",
+        "inference_time_us":"TBD",
+        "sram":"TBD"
+      },
+      "MSPM0G3519":{
+        "model_selection_factor":2,
+        "flash":"TBD",
+        "inference_time_us":"TBD",
+        "sram":"TBD"
+      },
+      "MSPM0G5187":{
+        "model_selection_factor":2,
+        "flash":"TBD",
+        "inference_time_us":"TBD",
+        "sram":"TBD"
+      },
+      "MSPM33C32":{
+        "model_selection_factor":2,
+        "flash":"TBD",
+        "inference_time_us":"TBD",
+        "sram":"TBD"
+      },
+      "AM13E2":{
+        "model_selection_factor":2,
+        "flash":"TBD",
+        "inference_time_us":"TBD",
+        "sram":"TBD"
+      },
+      "CC2755":{
+        "model_selection_factor":2,
+        "flash":"TBD",
+        "inference_time_us":"TBD",
+        "sram":"TBD"
+      },
+      "CC1312":{
+        "model_selection_factor":2,
+        "flash":"TBD",
+        "inference_time_us":"TBD",
+        "sram":"TBD"
+      },
+      "CC1314":{
+        "model_selection_factor":2,
+        "flash":"TBD",
+        "inference_time_us":"TBD",
+        "sram":"TBD"
+      },
+      "CC1352":{
+        "model_selection_factor":2,
+        "flash":"TBD",
+        "inference_time_us":"TBD",
+        "sram":"TBD"
+      },
+      "CC1354":{
+        "model_selection_factor":2,
+        "flash":"TBD",
+        "inference_time_us":"TBD",
+        "sram":"TBD"
+      },
+      "CC35X1":{
+        "model_selection_factor":2,
+        "flash":"TBD",
+        "inference_time_us":"TBD",
+        "sram":"TBD"
+      },
+      "AM263":{
+        "model_selection_factor":2,
+        "flash":"TBD",
+        "inference_time_us":"TBD",
+        "sram":"TBD"
+      },
+      "AM263P":{
+        "model_selection_factor":2,
+        "flash":"TBD",
+        "inference_time_us":"TBD",
+        "sram":"TBD"
+      },
+      "AM261":{
+        "model_selection_factor":2,
+        "flash":"TBD",
+        "inference_time_us":"TBD",
+        "sram":"TBD"
+      }
+    },
+    "project_path":null,
+    "dataset_path":null,
+    "training_path":"C:\\ece3906\\3906test by TI\\runs\\motor_load_ti_v1\\run\\formal_raw128_v3\\training\\base",
+    "training_path_quantization":"C:\\ece3906\\3906test by TI\\runs\\motor_load_ti_v1\\run\\formal_raw128_v3\\training\\quantization",
+    "log_file_path":"C:\\ece3906\\3906test by TI\\runs\\motor_load_ti_v1\\run\\formal_raw128_v3\\training\\base\\run.log",
+    "file_level_classification_log_path":"C:\\ece3906\\3906test by TI\\runs\\motor_load_ti_v1\\run\\formal_raw128_v3\\training\\base\\file_level_classification_summary.log",
+    "log_summary_regex":{
+      "js":[
+        {
+          "type":"Epoch (FloatTrain)",
+          "name":"Epoch (FloatTrain)",
+          "description":"Epochs (FloatTrain)",
+          "unit":"Epoch",
+          "value":null,
+          "regex":[
+            {
+              "op":"search",
+              "pattern":"FloatTrain: Epoch:\\s+\\[(?<eid>\\d+)\\]\\s+Total",
+              "groupId":"eid"
+            }
+          ]
+        },
+        {
+          "type":"Training Loss (FloatTrain)",
+          "name":"Loss (FloatTrain)",
+          "description":"Training Loss (FloatTrain)",
+          "unit":"Loss",
+          "value":null,
+          "regex":[
+            {
+              "op":"search",
+              "pattern":"FloatTrain: Epoch:.*?loss:\\s+(?<loss>[0-9\\.]+)",
+              "groupId":"loss"
+            }
+          ]
+        },
+        {
+          "type":"Validation Accuracy (FloatTrain)",
+          "name":"Accuracy (FloatTrain)",
+          "description":"Validation Accuracy (FloatTrain)",
+          "unit":"Accuracy Top-1%",
+          "value":null,
+          "regex":[
+            {
+              "op":"search",
+              "pattern":"FloatTrain: Test:\\s+\\s+Acc@1\\s+(?<accuracy>[-+e\\d+\\.\\d+]+)",
+              "groupId":"accuracy",
+              "scale_factor":1
+            }
+          ]
+        },
+        {
+          "type":"F1-Score (FloatTrain)",
+          "name":"F1-Score (FloatTrain)",
+          "description":"F1-Score (FloatTrain)",
+          "unit":"F1-Score",
+          "value":null,
+          "regex":[
+            {
+              "op":"search",
+              "pattern":"FloatTrain: Test:\\s+\\s+F1-Score\\s+(?<f1score>[-+e\\d+\\.\\d+]+)",
+              "groupId":"f1score",
+              "scale_factor":1
+            }
+          ]
+        },
+        {
+          "type":"Confusion Matrix (FloatTrain)",
+          "name":"Confusion Matrix (FloatTrain)",
+          "description":"Confusion Matrix (FloatTrain)",
+          "unit":"Confusion Matrix",
+          "value":null,
+          "regex":[
+            {
+              "op":"search",
+              "pattern":"FloatTrain:\\s*Confusion Matrix:(\\r\\n|\\r|\\n)(?<cm>[\\s\\S]+?)INFO",
+              "groupId":"cm",
+              "scale_factor":1
+            }
+          ]
+        },
+        {
+          "type":"Epoch (QuantTrain)",
+          "name":"Epoch (QuantTrain)",
+          "description":"Epochs (QuantTrain)",
+          "unit":"Epoch",
+          "value":null,
+          "regex":[
+            {
+              "op":"search",
+              "pattern":"QuantTrain: Epoch:\\s+\\[(?<eid>\\d+)\\]\\s+Total",
+              "groupId":"eid"
+            }
+          ]
+        },
+        {
+          "type":"Training Loss (QuantTrain)",
+          "name":"Loss (QuantTrain)",
+          "description":"Training Loss (QuantTrain)",
+          "unit":"Loss",
+          "value":null,
+          "regex":[
+            {
+              "op":"search",
+              "pattern":"QuantTrain: Epoch:.*?loss:\\s+(?<loss>[0-9\\.]+)",
+              "groupId":"loss"
+            }
+          ]
+        },
+        {
+          "type":"F1-Score (QuantTrain)",
+          "name":"F1-Score (QuantTrain)",
+          "description":"F1-Score (QuantTrain)",
+          "unit":"F1-Score",
+          "value":null,
+          "regex":[
+            {
+              "op":"search",
+              "pattern":"QuantTrain: Test:\\s+\\s+F1-Score\\s+(?<f1score>[-+e\\d+\\.\\d+]+)",
+              "groupId":"f1score",
+              "scale_factor":1
+            }
+          ]
+        },
+        {
+          "type":"Confusion Matrix (QuantTrain)",
+          "name":"Confusion Matrix (QuantTrain)",
+          "description":"Confusion Matrix (QuantTrain)",
+          "unit":"Confusion Matrix",
+          "value":null,
+          "regex":[
+            {
+              "op":"search",
+              "pattern":"QuantTrain:\\s*Confusion Matrix:(\\r\\n|\\r|\\n)(?<cm>[\\s\\S]+?)INFO",
+              "groupId":"cm",
+              "scale_factor":1
+            }
+          ]
+        },
+        {
+          "type":"Validation Accuracy (QuantTrain)",
+          "name":"Accuracy (QuantTrain)",
+          "description":"Validation Accuracy (QuantTrain)",
+          "unit":"Accuracy Top-1%",
+          "value":null,
+          "regex":[
+            {
+              "op":"search",
+              "pattern":"QuantTrain: Test:\\s+\\s+Acc@1\\s+(?<accuracy>[-+e\\d+\\.\\d+]+)",
+              "groupId":"accuracy",
+              "scale_factor":1
+            }
+          ]
+        },
+        {
+          "type":"Epoch (QuantTrain, BestEpoch)",
+          "name":"Epoch (QuantTrain, BestEpoch)",
+          "description":"Epochs (QuantTrain, BestEpoch)",
+          "unit":"Epoch",
+          "value":null,
+          "regex":[
+            {
+              "op":"search",
+              "pattern":"QuantTrain.BestEpoch: Best Epoch:\\s+(?<eid>\\d+)\\s*",
+              "groupId":"eid"
+            }
+          ]
+        },
+        {
+          "type":"F1-Score (QuantTrain, BestEpoch)",
+          "name":"F1-Score (QuantTrain, BestEpoch)",
+          "description":"F1-Score (QuantTrain, BestEpoch)",
+          "unit":"F1-Score",
+          "value":null,
+          "regex":[
+            {
+              "op":"search",
+              "pattern":"QuantTrain.BestEpoch:\\s+F1-Score\\s+(?<f1score>[-+e\\d+\\.\\d+]+)",
+              "groupId":"f1score",
+              "scale_factor":1
+            }
+          ]
+        },
+        {
+          "type":"Confusion Matrix (QuantTrain, BestEpoch)",
+          "name":"Confusion Matrix (QuantTrain, BestEpoch)",
+          "description":"Confusion Matrix (QuantTrain, BestEpoch)",
+          "unit":"Confusion Matrix",
+          "value":null,
+          "regex":[
+            {
+              "op":"search",
+              "pattern":"QuantTrain.BestEpoch:\\s*Confusion Matrix:(\\r\\n|\\r|\\n)(?<cm>[\\s\\S]+?)INFO",
+              "groupId":"cm",
+              "scale_factor":1
+            }
+          ]
+        },
+        {
+          "type":"Validation Accuracy (QuantTrain, BestEpoch)",
+          "name":"Accuracy (QuantTrain, BestEpoch)",
+          "description":"Validation Accuracy (QuantTrain, BestEpoch)",
+          "unit":"Accuracy Top-1%",
+          "value":null,
+          "regex":[
+            {
+              "op":"search",
+              "pattern":"QuantTrain.BestEpoch: Acc@1\\s+(?<accuracy>[-+e\\d+\\.\\d+]+)",
+              "groupId":"accuracy",
+              "scale_factor":1
+            }
+          ]
+        },
+        {
+          "type":"Epoch (FloatTrain, BestEpoch)",
+          "name":"Epoch (FloatTrain, BestEpoch)",
+          "description":"Epochs (FloatTrain, BestEpoch)",
+          "unit":"Epoch",
+          "value":null,
+          "regex":[
+            {
+              "op":"search",
+              "pattern":"FloatTrain.BestEpoch\\s*: Best Epoch:\\s+(?<eid>\\d+)\\s*",
+              "groupId":"eid"
+            }
+          ]
+        },
+        {
+          "type":"F1-Score (FloatTrain, BestEpoch)",
+          "name":"F1-Score (FloatTrain, BestEpoch)",
+          "description":"F1-Score (FloatTrain, BestEpoch)",
+          "unit":"F1-Score",
+          "value":null,
+          "regex":[
+            {
+              "op":"search",
+              "pattern":"FloatTrain.BestEpoch\\s*:\\s+F1-Score\\s+(?<f1score>[-+e\\d+\\.\\d+]+)",
+              "groupId":"f1score",
+              "scale_factor":1
+            }
+          ]
+        },
+        {
+          "type":"Confusion Matrix (FloatTrain, BestEpoch)",
+          "name":"Confusion Matrix (FloatTrain, BestEpoch)",
+          "description":"Confusion Matrix (FloatTrain, BestEpoch)",
+          "unit":"Confusion Matrix",
+          "value":null,
+          "regex":[
+            {
+              "op":"search",
+              "pattern":"FloatTrain.BestEpoch\\s*:\\s*Confusion Matrix:(\\r\\n|\\r|\\n)(?<cm>[\\s\\S]+?)INFO",
+              "groupId":"cm",
+              "scale_factor":1
+            }
+          ]
+        },
+        {
+          "type":"Validation Accuracy (FloatTrain, BestEpoch)",
+          "name":"Accuracy (FloatTrain, BestEpoch)",
+          "description":"Validation Accuracy (FloatTrain, BestEpoch)",
+          "unit":"Accuracy Top-1%",
+          "value":null,
+          "regex":[
+            {
+              "op":"search",
+              "pattern":"FloatTrain.BestEpoch\\s*: Acc@1\\s+(?<accuracy>[-+e\\d+\\.\\d+]+)",
+              "groupId":"accuracy",
+              "scale_factor":1
+            }
+          ]
+        },
+        {
+          "type":"Test Accuracy (Test Data)",
+          "name":"Accuracy (Test Data)",
+          "description":"Test Accuracy (Test Data)",
+          "unit":"Accuracy Top-1%",
+          "value":null,
+          "regex":[
+            {
+              "op":"search",
+              "pattern":"test_data\\s*:\\s*Test Data Evaluation Accuracy:\\s+(?<accuracy>[-+e\\d+\\.\\d+]+)%",
+              "groupId":"accuracy",
+              "scale_factor":1
+            }
+          ]
+        },
+        {
+          "type":"Confusion Matrix (Test Data)",
+          "name":"Confusion Matrix",
+          "description":"Confusion Matrix (Test Data)",
+          "unit":"Confusion Matrix",
+          "value":null,
+          "regex":[
+            {
+              "op":"search",
+              "pattern":"test_data\\s*:\\s*Confusion Matrix:(\\r\\n|\\r|\\n)(?<cm>[\\s\\S]+?)INFO",
+              "groupId":"cm",
+              "scale_factor":1
+            }
+          ]
+        },
+        {
+          "type":"Matrix Label",
+          "name":"Matrix Label",
+          "description":"Matrix Label",
+          "unit":"Matrix Label",
+          "value":null,
+          "regex":[
+            {
+              "op":"search",
+              "pattern":"Ground Truth:\\s*(?<label>\\w+)\\s*\\|\\s*",
+              "scale_factor":1,
+              "groupId":"label"
+            }
+          ]
+        },
+        {
+          "type":"Matrix Cell",
+          "name":"Matrix Cell",
+          "description":"Matrix Cell",
+          "unit":"Matrix Cell",
+          "value":null,
+          "regex":[
+            {
+              "op":"search",
+              "pattern":"\\|\\s*(?<cell>\\d+)",
+              "scale_factor":1,
+              "groupId":"cell"
+            }
+          ]
+        }
+      ]
+    },
+    "training_epochs":100,
+    "warmup_epochs":1,
+    "num_last_epochs":5,
+    "batch_size":32,
+    "learning_rate":0.01,
+    "lambda_reg":0,
+    "optimizer":"adam",
+    "weight_decay":0.0001,
+    "lr_scheduler":"cosineannealinglr",
+    "training_device":"cpu",
+    "num_gpus":0,
+    "distributed":false,
+    "training_master_port":29500,
+    "train_output_path":null,
+    "run_quant_train_only":false,
+    "quantization":2,
+    "quantization_method":"QAT",
+    "quantization_weight_bitwidth":8,
+    "quantization_activation_bitwidth":8,
+    "output_int":true,
+    "dual_op":false,
+    "properties":[
+      {
+        "type":"group",
+        "dynamic":true,
+        "script":"generictimeseriesclassification.py",
+        "name":"preprocessing_group",
+        "label":"Preprocessing Parameters",
+        "default":[]
+      },
+      {
+        "type":"group",
+        "dynamic":true,
+        "script":"generictimeseriesclassification.py",
+        "name":"train_group",
+        "label":"Training Parameters",
+        "default":[]
+      }
+    ],
+    "nas_enabled":false,
+    "nas_optimization_mode":"Memory",
+    "nas_epochs":10,
+    "nas_model_size":null,
+    "nas_nodes_per_layer":4,
+    "nas_layers":3,
+    "nas_init_channels":1,
+    "nas_init_channel_multiplier":3,
+    "nas_fanout_concat":4,
+    "load_saved_model":null,
+    "ondevice_training":false,
+    "export_samples_per_class":[
+      10,
+      10,
+      10
+    ],
+    "trainable_layers_from_last":1,
+    "auto_quantization":false,
+    "autoquant_tolerance_classification":0.05,
+    "autoquant_tolerance_regression":0.05,
+    "autoquant_tolerance_forecasting":2.0,
+    "autoquant_tolerance_anomaly":2.0,
+    "training_devices":{
+      "cpu":true,
+      "cuda":true,
+      "mps":true
+    },
+    "model_packaged_path":"C:\\ece3906\\3906test by TI\\runs\\motor_load_ti_v1\\run\\formal_raw128_v3\\training\\base\\_formal_raw128_v3.zip",
+    "summary_file_path":"C:\\ece3906\\3906test by TI\\runs\\motor_load_ti_v1\\run\\formal_raw128_v3\\training\\base\\summary.yaml",
+    "model_checkpoint_path":"C:\\ece3906\\3906test by TI\\runs\\motor_load_ti_v1\\run\\formal_raw128_v3\\training\\base\\checkpoint.pth",
+    "model_export_path":"C:\\ece3906\\3906test by TI\\runs\\motor_load_ti_v1\\run\\formal_raw128_v3\\training\\base\\model.onnx",
+    "model_proto_path":null,
+    "tspa_license_path":"C:\\ece3906\\.conda-ti310\\lib\\site-packages\\tinyml_modelmaker\\ai_modules\\timeseries\\training\\tinyml_tinyverse\\LICENSE.txt",
+    "model_checkpoint_path_quantization":"C:\\ece3906\\3906test by TI\\runs\\motor_load_ti_v1\\run\\formal_raw128_v3\\training\\quantization\\checkpoint.pth",
+    "model_export_path_quantization":"C:\\ece3906\\3906test by TI\\runs\\motor_load_ti_v1\\run\\formal_raw128_v3\\training\\quantization\\model.onnx"
+  },
+  "testing":{
+    "enable":true,
+    "skip_train":false,
+    "device_inference":false,
+    "test_data":null,
+    "model_path":null
+  },
+  "data_processing_feature_extraction":{
+    "sampling_rate":100,
+    "new_sr":100,
+    "frame_size":128,
+    "forecast_horizon":1,
+    "stride_size":0.078125,
+    "variables":1,
+    "target_variables":[],
+    "resampling_factor":1,
+    "gain_variations":null,
+    "feature_extraction_name":null,
+    "feat_ext_transform":[],
+    "data_proc_transforms":[
+      "SimpleWindow"
+    ],
+    "feature_size_per_frame":128,
+    "num_frame_concat":1,
+    "frame_skip":1,
+    "q15_scale_factor":4,
+    "min_bin":1,
+    "normalize_bin":0,
+    "store_feat_ext_data":false,
+    "feat_ext_store_dir":null,
+    "dont_train_just_feat_ext":false,
+    "dc_remove":false,
+    "analysis_bandwidth":1,
+    "window_count":1,
+    "chunk_size":1,
+    "fft_size":1,
+    "log_base":null,
+    "log_mul":null,
+    "log_threshold":null,
+    "stacking":"2D1",
+    "offset":0,
+    "scale":null,
+    "nn_for_feature_extraction":false,
+    "gof_test":false
+  },
+  "compilation":{
+    "enable":true,
+    "model_path":null,
+    "compile_output_path":null,
+    "compile_preset_name":"default_preset",
+    "keep_libc_files":true,
+    "properties":[
+      {
+        "label":"Compilation Preset",
+        "name":"compile_preset_name",
+        "type":"enum",
+        "default":"default_preset",
+        "enum":[
+          {
+            "value":"default_preset",
+            "label":"Default best",
+            "tooltip":"Default Inference Mode"
+          }
+        ]
+      }
+    ],
+    "target":"c, ti-npu type=hard skip_normalize=true output_int=true",
+    "target_c_mcpu":"c28",
+    "cross_compiler":"C:\\ece3906\\3906TE~1\\TOOLS~1\\TI-CGT~1.LTS\\bin\\cl2000",
+    "cross_compiler_options":"--abi=eabi -O3 --opt_for_speed=5 --c99 -v28 -ml -mt --gen_func_subsections --float_support=fpu32 -IC:\\ece3906\\3906TE~1\\TOOLS~1\\TI-CGT~1.LTS\\include -I.",
+    "compilation_path":"C:\\ece3906\\3906test by TI\\runs\\motor_load_ti_v1\\run\\formal_raw128_v3\\compilation",
+    "model_packaged_path":"C:\\ece3906\\3906test by TI\\runs\\motor_load_ti_v1\\run\\formal_raw128_v3\\compilation\\_formal_raw128_v3_F28P55.zip",
+    "model_compiled_path":"C:\\ece3906\\3906test by TI\\runs\\motor_load_ti_v1\\run\\formal_raw128_v3\\compilation\\artifacts",
+    "log_file_path":"C:\\ece3906\\3906test by TI\\runs\\motor_load_ti_v1\\run\\formal_raw128_v3\\compilation\\run.log",
+    "log_summary_regex":{
+      "js":[
+        {
+          "type":"Progress",
+          "name":"Progress",
+          "description":"Progress of Compilation",
+          "unit":"Frame",
+          "value":null,
+          "regex":[
+            {
+              "op":"search",
+              "pattern":"infer\\s+\\:\\s+.*?\\s+(?<infer>\\d+)",
+              "groupId":"infer"
+            }
+          ]
+        },
+        {
+          "type":"Completed",
+          "name":"Completed",
+          "description":"Completion of Compilation",
+          "unit":null,
+          "value":null,
+          "regex":[
+            {
+              "op":"search",
+              "pattern":"success\\:.*compilation\\s+completed",
+              "groupId":"",
+              "dtype":"str",
+              "case_sensitive":false
+            }
+          ]
+        }
+      ]
+    },
+    "summary_file_path":"C:\\ece3906\\3906test by TI\\runs\\motor_load_ti_v1\\run\\formal_raw128_v3\\compilation\\artifacts\\summary.yaml",
+    "output_tensors_path":"C:\\ece3906\\3906test by TI\\runs\\motor_load_ti_v1\\run\\formal_raw128_v3\\compilation\\artifacts\\outputs",
+    "model_visualization_path":"C:\\ece3906\\3906test by TI\\runs\\motor_load_ti_v1\\run\\formal_raw128_v3\\compilation\\artifacts\\artifacts\\tempDir\\runtimes_visualization.svg",
+    "tspa_license_path":"C:\\ece3906\\.conda-ti310\\lib\\site-packages\\tinyml_modelmaker\\ai_modules\\common\\compilation\\LICENSE.txt"
+  }
+}

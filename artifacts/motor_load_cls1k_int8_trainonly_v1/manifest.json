@@ -1,0 +1,261 @@
+{
+  "schema_version": 1,
+  "model_id": "motor_load_cls1k_int8_trainonly_v1",
+  "task_id": "public_motor_load",
+  "source_run_id": "formal_raw128_v3",
+  "model_name": "CLS_1k_NPU",
+  "target_device": "F28P55",
+  "tool_versions": {
+    "python": "3.10.21 | packaged by conda-forge | (main, Aug 21 2026, 22:38:44) [MSC v.1944 64 bit (AMD64)]",
+    "python_executable": "C:\\ece3906\\.conda-ti310\\python.exe",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "packages": {
+      "tinyml_modelmaker": {
+        "version": "1.4.0",
+        "location": "C:\\ece3906\\.conda-ti310\\lib\\site-packages"
+      },
+      "tinyml_modelzoo": {
+        "version": "1.4.0",
+        "location": "C:\\ece3906\\.conda-ti310\\lib\\site-packages"
+      },
+      "tinyml_tinyverse": {
+        "version": "1.4.0",
+        "location": "C:\\ece3906\\.conda-ti310\\lib\\site-packages"
+      },
+      "tinyml_torchmodelopt": {
+        "version": "1.4.0",
+        "location": "C:\\ece3906\\.conda-ti310\\lib\\site-packages"
+      },
+      "torch": {
+        "version": "2.7.1",
+        "location": "C:\\ece3906\\.conda-ti310\\lib\\site-packages"
+      },
+      "onnx": {
+        "version": "1.19.1",
+        "location": "C:\\ece3906\\.conda-ti310\\lib\\site-packages"
+      },
+      "onnxruntime": {
+        "version": "1.23.2",
+        "location": "C:\\ece3906\\.conda-ti310\\lib\\site-packages"
+      },
+      "tvm": {
+        "version": null
+      },
+      "ti-mcu-nnc": {
+        "version": "2.1.2",
+        "location": "C:\\ece3906\\.conda-ti310\\lib\\site-packages"
+      }
+    },
+    "source_dataset_sha256": "85203c4b3ad6fbdd05221e1be7fd41ce733376c0f316d7fd5542b604a6854605",
+    "cl2000": "C:\\ece3906\\3906test by TI\\.tools\\ti-cgt-c2000_25.11.1.LTS\\bin\\cl2000.exe",
+    "compiler_version": "25.11.1",
+    "compiler_candidates_checked": [
+      "C:\\Users\\24703\\bin\\ti-cgt-c2000_25.11.1.LTS\\bin\\cl2000.exe",
+      "C:\\ece3906\\3906test by TI\\.tools\\ti-cgt-c2000_25.11.1.LTS\\bin\\cl2000.exe",
+      "C:\\ti\\ccs\\tools\\compiler\\ti-cgt-c2000_25.11.1.LTS\\bin\\cl2000.exe"
+    ],
+    "board_execution": "not_verified"
+  },
+  "dataset_hash": "09c16c9202fb216f4ccef076d7b0ce12b52d6b7b0570f12afff1e5f0df4dc2b2",
+  "records_hash": "f3824d1883d8b168c42962f05a42f79eb74010b55e23fb336427350da79a768c",
+  "split_hash": "84becef710f9935c245f3820cfbbde50e2ec7588b089db53c3f0fa5f019ad8d0",
+  "config_hash": "737775fd2e250517d39636479cdcdcb494281a44f6ba0d4709c4fa2c74f7bbf2",
+  "class_names": [
+    "loaded",
+    "no_load"
+  ],
+  "class_to_index": {
+    "loaded": 0,
+    "no_load": 1
+  },
+  "score_semantics": "未校准的空载/带载模型分数；量化整数按实际输出 scale 解码后 softmax；不表示夹物概率或危险程度。",
+  "decision_rule": "argmax decoded logits; tie chooses TI class index 0",
+  "input_signals": [
+    "current_A"
+  ],
+  "signal_units": {
+    "current_A": "A",
+    "voltage_V": "V (display only)"
+  },
+  "sample_rate_hz": 100,
+  "window_samples": 128,
+  "stride_samples": 10,
+  "preprocessing_version": "raw_current_causal_128_stride10_v1",
+  "fitted_parameters": {},
+  "input_layout": "NCHW",
+  "input_shape": [
+    1,
+    1,
+    128,
+    1
+  ],
+  "input_dtype": "float32",
+  "quantization_mode": "TINPU_QAT_fixed_8bit",
+  "weight_bits": 8,
+  "activation_bits": 8,
+  "quantization_parameters": {
+    "scale": 0.0625,
+    "zero_point": 0,
+    "observer_zero_point": 127,
+    "evidence": "Captured final dequantizer input scale during the same TI ONNX export. TINPU from_qlinear emits signed centered codes; official from_dq_with_dq multiplies by scale without subtracting observer zero point.",
+    "weight_bits": 8,
+    "activation_bits": 8,
+    "output_semantics": "signed integer-valued logits transported as float32; logits = raw * scale",
+    "model_sha256": "1115462c207d99d5b3c108b4141a4978cf7e018db9f9a256ad7fe44aabb54918",
+    "at_export_ciphertext_sha256": "1115462c207d99d5b3c108b4141a4978cf7e018db9f9a256ad7fe44aabb54918"
+  },
+  "output_names": {
+    "ti_float_pc": "49",
+    "ti_quant_pc": "142"
+  },
+  "output_dtype": {
+    "ti_float_pc": "tensor(float)",
+    "ti_quant_pc": "tensor(float)"
+  },
+  "output_decode": {
+    "kind": "affine_quantized_logits",
+    "scale": 0.0625,
+    "zero_point": 0,
+    "evidence": "quantization.json"
+  },
+  "available_backends": [
+    "ti_quant_pc",
+    "ti_float_pc"
+  ],
+  "execution_location": "PC CPU · ONNX Runtime",
+  "baseline": {
+    "method": "mean_current_threshold",
+    "threshold_A": 1.2373046875,
+    "candidate_source": "train window means",
+    "selection_split": "validation",
+    "selection_metric": "balanced_accuracy_then_accuracy_then_lower_threshold",
+    "validation": {
+      "n": 136,
+      "accuracy": 1.0,
+      "balanced_accuracy": 1.0,
+      "confusion_matrix": [
+        [
+          108,
+          0
+        ],
+        [
+          0,
+          28
+        ]
+      ],
+      "recall": {
+        "loaded": 1.0,
+        "no_load": 1.0
+      }
+    },
+    "input_signals": [
+      "current_A"
+    ],
+    "window_samples": 128,
+    "stride_samples": 10
+  },
+  "backends": {
+    "ti_float_pc": {
+      "path": "float.onnx",
+      "encrypted": false,
+      "output_decode": {
+        "kind": "float_logits"
+      }
+    },
+    "ti_quant_pc": {
+      "path": "quant.onnx",
+      "encrypted": false,
+      "output_decode": {
+        "kind": "affine_quantized_logits",
+        "scale": 0.0625,
+        "zero_point": 0,
+        "evidence": "quantization.json"
+      }
+    }
+  },
+  "external_hashes": {
+    "data/records.json": "f3824d1883d8b168c42962f05a42f79eb74010b55e23fb336427350da79a768c",
+    "data/split_manifest.json": "84becef710f9935c245f3820cfbbde50e2ec7588b089db53c3f0fa5f019ad8d0",
+    "data/loader_verification.json": "a5c435142042ffdba5e2ac712ab7c50cd3ae957e2a0eaaa6ba964211f241d684"
+  },
+  "artifact_hashes": {
+    "deployment_status.json": "9fee471793421360ad96e88bfccba3b5fa644862a229502163fa00b8e9e1732e",
+    "effective_config.yaml": "737775fd2e250517d39636479cdcdcb494281a44f6ba0d4709c4fa2c74f7bbf2",
+    "float.onnx": "9f3b7b7aca7f8748f4e48da2335265da567a4fb4247d7ae13f87658899fd56f4",
+    "quant.onnx": "1115462c207d99d5b3c108b4141a4978cf7e018db9f9a256ad7fe44aabb54918",
+    "quantization.json": "205b8ef0d70ed7686d9207c6a7961ada95b070fd683862b8bfd5d4eb6e9331de",
+    "report.json": "77b02edad47960d4065f32713cded7b1a8be19dc3c85d4dd11378c20bfd5c9a1",
+    "ti_pipeline_status.json": "3295855d9034e7aa7efe1c89362d97528f4db0949b265085c79857f7b7904de2",
+    "validation_observer_isolation.json": "17ee015989fede5dc1a39925d6ee826a8baf2fe3c5ee53b9867bbce613ce9e15",
+    "verification.json": "61d06a81fd6dadc59fd99a2882f2b3ca4cb431addbf047b72ac55e8778c04ea2",
+    "window_predictions.json": "bb51ad443b87c0a72ffa3185ed8ee41e6bda0c734cd87f54d3bfe1576444b226",
+    "deployment/compile.log": "f5d93ddc8cffa9b612ff45703aa6306ab8446768967e422ad1ce26220f084477",
+    "deployment/evidence.json": "d47809bcb13bbcebf6d7c8de446f4bc69e14ed6e959f96d8cb8c23aac59900fb",
+    "deployment/lib0.c": "abf231133b804cbca8109bdec642d9c2444025529ef791876ab327ecc9afabeb",
+    "deployment/lib1.c": "93f1f76f985056452d76fcc0a03c0bfa1a09f64cd91f09f674949d24922d5cca",
+    "deployment/lib2.c": "eb3f89788d57a43df898e8d95013e93bbd1df496469e79cc5d7ca08193ee4f24",
+    "deployment/mod.a": "b1b93de78d5bdf7898b800d026b0fa240c860cb6c8692e323f23c38502a0cdb4",
+    "deployment/ti_compiler_status.json": "3059975b723169db4f4197d09f3da3e20fb34011b9a34b6a91fcb10feefcfb61",
+    "deployment/tvmgen_default.h": "58e94abc80fc8adf1e4fb25b439d10d1ba5d08b27149a4abb9d57b0e44e49e74",
+    "golden_vectors/ti_test_vector.c": "bbbc62dd2a17255717cb22f0377db5f94edeacceea5e72e3e42c404ec8a8080e",
+    "golden_vectors/user_input_config.h": "a1e4bd1320c008fc99b26bf21d18682b659936cb4f2a55c003001ce6eef51e9f",
+    "golden_vectors/vectors.json": "a23eeee835efc1696c88c228b5e5f9b7404dde92fc54a6e1004e8acd6b9d10c0"
+  },
+  "stage_status": {
+    "A1": "passed",
+    "A2": "passed",
+    "A3": "passed",
+    "A4": "passed",
+    "A5": "passed",
+    "A6": "passed",
+    "A7": "passed",
+    "B1": "not_verified",
+    "B2": "not_verified",
+    "B3": "not_started",
+    "B4": "not_started",
+    "B5": "not_started"
+  },
+  "compiled_interface": {
+    "input_dtype": "int8",
+    "input_shape": [
+      1,
+      1,
+      128,
+      1
+    ],
+    "output_dtype": "int8",
+    "output_shape": [
+      1,
+      2
+    ],
+    "input_normalization": {
+      "bias": [
+        -1.3224177
+      ],
+      "scale": [
+        150.0
+      ],
+      "shift": [
+        5.0
+      ]
+    },
+    "input_formula": "clip(((int32_t)((raw_current_A + bias) * scale)) >> shift, -128, 127)",
+    "input_cast": "C int32 truncation toward zero; arithmetic right shift; saturate to int8",
+    "output_decode": {
+      "kind": "affine_quantized_logits",
+      "scale": 0.0625,
+      "zero_point": 0,
+      "evidence": "quantization.json"
+    },
+    "evidence": "deployment/tvmgen_default.h",
+    "board_execution": "not_verified",
+    "functions": [
+      "TI_NPU_init",
+      "tvmgen_default_run"
+    ],
+    "cpu_operators": [
+      "reshape",
+      "nn.pad"
+    ]
+  }
+}
